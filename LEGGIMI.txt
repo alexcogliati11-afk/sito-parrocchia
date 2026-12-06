@@ -1,0 +1,20 @@
+SITO DELLA PARROCCHIA IMMACOLATO CUORE DI MARIA – TRIESTE
+
+Come aggiornare orari e avvisi
+------------------------------
+Apri il file "aggiorna-qui.js" e modifica solo il testo tra i due accenti gravi ` `.
+
+- Orari delle messe: una riga per tipo, nel formato   quando | orari
+- Avvisi: una riga per avviso, nel formato           data | titolo | testo
+  Il primo avviso in alto è il più recente. Per togliere un avviso cancella la sua riga.
+
+Non serve toccare gli altri file.
+
+Pagine
+------
+index.html    Home
+orari.html    Orari delle messe, ufficio parrocchiale e mappa
+avvisi.html   Avvisi ed eventi
+storia.html   Chi siamo e storia
+offerte.html  Offerte con IBAN e QR code per il bonifico
+img/          QR code del bonifico (qr-bonifico.png va bene anche per la stampa)
