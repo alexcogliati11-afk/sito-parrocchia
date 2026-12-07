@@ -28,3 +28,12 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }));
 });
+
+// Link "Liturgia del giorno": punta sempre alla data di oggi
+document.addEventListener('DOMContentLoaded', function () {
+  var d = new Date();
+  var data = d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0');
+  document.querySelectorAll('a[data-liturgia]').forEach(function (a) {
+    a.href = 'https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=' + data;
+  });
+});
