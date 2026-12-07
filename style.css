@@ -56,3 +56,7 @@ footer .griglia{gap:16px}
 
 .orario strong{color:var(--blu)}
 .hero h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.3)}
+.link-enti{list-style:none;padding:0;margin:12px 0 24px}
+.link-enti li{background:#fff;border-left:5px solid var(--oro);border-radius:10px;padding:12px 16px;margin:8px 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.link-enti a{color:var(--blu);text-decoration:none}
+.link-enti a:hover{text-decoration:underline}
