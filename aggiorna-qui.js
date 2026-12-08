@@ -20,7 +20,7 @@ Santo Rosario (dal lunedì al sabato) | 18.00
 
 const ORARIO_UFFICIO = `Sabato dalle 17.00 alle 18.00 (orario provvisorio)`;
 
-const FOGLIO = `in-famiglia-2026-35.pdf | N. 35/26 · 6 – 12 dicembre 2026`;
+const FOGLIO = `in-famiglia-2026-35.pdf?v=4 | N. 35/26 · 6 – 12 dicembre 2026`;
 
 const AVVISI = `
 Avvento 2026 | Dona una notte al caldo | La Diocesi e la Caritas dedicano la campagna d’Avvento al Piano Freddo, l’accoglienza notturna per chi è in strada. Come donare: nel foglio “In Famiglia” di questa settimana.
