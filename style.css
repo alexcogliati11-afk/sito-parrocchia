@@ -179,3 +179,4 @@ footer{padding-bottom:80px}
 .foglio::before{background:linear-gradient(90deg,#f5a400,#e3264a)!important}
 .foglio-icona{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,#ffc233,#ff7a1a);font-size:1.8rem}
 @media (max-width:600px){.foglio{grid-template-columns:auto 1fr}.foglio .bottone{grid-column:1/-1;text-align:center}}
+.testo-legale{max-width:780px}.testo-legale h2{margin-top:30px;font-size:1.35rem}.testo-legale li{margin:6px 0}
