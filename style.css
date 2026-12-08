@@ -60,3 +60,5 @@ footer .griglia{gap:16px}
 .link-enti li{background:#fff;border-left:5px solid var(--oro);border-radius:10px;padding:12px 16px;margin:8px 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
 .link-enti a{color:var(--blu);text-decoration:none}
 .link-enti a:hover{text-decoration:underline}
+.bottone.verde{background:linear-gradient(90deg,#0b8f6f,#0e9aa7);box-shadow:0 4px 12px rgba(11,143,111,.3)}
+.bottone.viola{background:linear-gradient(90deg,#7b3fe4,#c026d3);box-shadow:0 4px 12px rgba(123,63,228,.3)}
