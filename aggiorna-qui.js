@@ -15,6 +15,7 @@ const ORARI_MESSE = `
 Feriali (dal lunedì al sabato) | 8.00 e 18.30
 Prefestiva (sabato e vigilie) | 18.30
 Domenica e festivi | 8.30, 10.00, 11.30 e 20.00
+Santo Rosario (dal lunedì al sabato) | 18.00
 `;
 
 const ORARIO_UFFICIO = `Sabato dalle 17.00 alle 18.00 (orario provvisorio)`;
