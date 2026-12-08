@@ -62,3 +62,4 @@ footer .griglia{gap:16px}
 .link-enti a:hover{text-decoration:underline}
 .bottone.verde{background:linear-gradient(90deg,#0b8f6f,#0e9aa7);box-shadow:0 4px 12px rgba(11,143,111,.3)}
 .bottone.viola{background:linear-gradient(90deg,#7b3fe4,#c026d3);box-shadow:0 4px 12px rgba(123,63,228,.3)}
+.bottone.oro{background:linear-gradient(90deg,#f5a400,#ffc233);color:#3a2500;box-shadow:0 4px 12px rgba(245,164,0,.35)}
