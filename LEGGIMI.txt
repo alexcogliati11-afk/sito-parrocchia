@@ -8,6 +8,10 @@ Apri il file "aggiorna-qui.js" e modifica solo il testo tra i due accenti gravi 
 - Avvisi: una riga per avviso, nel formato           data | titolo | testo
   Il primo avviso in alto è il più recente. Per togliere un avviso cancella la sua riga.
 
+- Foglio settimanale "In Famiglia": copia il PDF nella cartella foglio/ e in
+  aggiorna-qui.js cambia la riga FOGLIO, nel formato   nome-del-file.pdf | numero e date
+  Per nascondere il riquadro lascia FOGLIO vuoto: const FOGLIO = ``;
+
 Non serve toccare gli altri file.
 
 Pagine

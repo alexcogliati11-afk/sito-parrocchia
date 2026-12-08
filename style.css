@@ -175,3 +175,7 @@ footer{padding-bottom:80px}
 @media (max-width:860px){.tessere{grid-template-columns:1fr 1fr;margin-top:-50px}.due-colonne{grid-template-columns:1fr}}
 @media (max-width:420px){.tessera{padding:16px 14px}.tessera strong{font-size:1.05rem}.tessera small{font-size:.8rem}.giovani{padding:28px 22px}}
 .giovani .etichetta{display:table}.due-colonne .scheda .bottone{align-self:flex-start}
+.foglio{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;margin:10px 0 30px}
+.foglio::before{background:linear-gradient(90deg,#f5a400,#e3264a)!important}
+.foglio-icona{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,#ffc233,#ff7a1a);font-size:1.8rem}
+@media (max-width:600px){.foglio{grid-template-columns:auto 1fr}.foglio .bottone{grid-column:1/-1;text-align:center}}

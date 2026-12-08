@@ -7,6 +7,8 @@
          data | titolo | testo
      Gli avvisi più in alto compaiono per primi.
    - Per cancellare un avviso, cancella la sua riga.
+   - FOGLIO "In Famiglia": metti il PDF nella cartella foglio/ e scrivi
+         nome-del-file.pdf | numero e date
    ===================================================================== */
 
 const ORARI_MESSE = `
@@ -17,6 +19,13 @@ Domenica e festivi | 8.30, 10.00, 11.30 e 20.00
 
 const ORARIO_UFFICIO = `Sabato dalle 17.00 alle 18.00 (orario provvisorio)`;
 
+const FOGLIO = `in-famiglia-2026-35.pdf | N. 35/26 · 6 – 12 dicembre 2026`;
+
 const AVVISI = `
+Avvento 2026 | Dona una notte al caldo | La Diocesi e la Caritas dedicano la campagna d’Avvento al Piano Freddo, l’accoglienza notturna per chi è in strada. Come donare: nel foglio “In Famiglia” di questa settimana.
+10 dicembre 2026 | Il Vescovo incontra la Caritas | Alle ore 18 il Vescovo incontra i volontari e il personale della Caritas.
+11 dicembre 2026 | Scuola di Teologia per tutti | Alle 18 in Seminario: “L’avventura della fede” – il Vangelo secondo Giovanni. Relatore don Stefano Romanello.
+12 dicembre 2026 | Recita natalizia | Alle ore 10 recita natalizia della Scuola dell’Infanzia della Beata Vergine.
+13 dicembre 2026 | Terza domenica di Avvento | La santa Messa delle ore 10 sarà animata dai bambini del catechismo.
 6 dicembre 2026 | Benvenuti nel nuovo sito | Da oggi la parrocchia ha un sito dove trovare orari delle messe, avvisi ed eventi. Tornate a trovarci!
 `;

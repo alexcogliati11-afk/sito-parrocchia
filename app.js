@@ -52,3 +52,13 @@ document.addEventListener('DOMContentLoaded', function () {
     oss.observe(el);
   });
 });
+
+// Foglio settimanale "In Famiglia"
+document.addEventListener('DOMContentLoaded', function () {
+  var box = document.querySelector('[data-foglio]');
+  if (!box) return;
+  if (typeof FOGLIO === 'undefined' || !FOGLIO.trim()) { box.style.display = 'none'; return; }
+  var parti = FOGLIO.split('|').map(function (s) { return s.trim(); });
+  box.querySelector('[data-foglio-link]').href = 'foglio/' + parti[0];
+  box.querySelector('[data-foglio-numero]').textContent = parti[1] || '';
+});
