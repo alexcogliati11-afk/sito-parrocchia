@@ -37,3 +37,18 @@ document.addEventListener('DOMContentLoaded', function () {
     a.href = 'https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=' + data;
   });
 });
+
+// Effetti: intestazione che si riduce e comparsa dei blocchi allo scorrimento
+document.addEventListener('DOMContentLoaded', function () {
+  var aggiorna = function () { document.body.classList.toggle('scorrendo', window.scrollY > 30); };
+  window.addEventListener('scroll', aggiorna, { passive: true }); aggiorna();
+  if (!('IntersectionObserver' in window)) return;
+  var oss = new IntersectionObserver(function (voci) {
+    voci.forEach(function (v) { if (v.isIntersecting) { v.target.classList.add('visibile'); oss.unobserve(v.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('main .scheda, main h2, main .avviso, main .link-enti li, main .galleria img, main .foto, main .griglia > div').forEach(function (el, i) {
+    el.classList.add('rivela');
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    oss.observe(el);
+  });
+});
