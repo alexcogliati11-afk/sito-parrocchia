@@ -6,9 +6,9 @@
 <title>Parrocchia Immacolato Cuore di Maria – Trieste</title>
 <meta name="description" content="Parrocchia Immacolato Cuore di Maria, via S. Anastasio a Trieste: orari delle messe, avvisi, eventi, storia e offerte.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261208d">
-<script src="aggiorna-qui.js?v=20261208d"></script>
-<script src="app.js?v=20261208d"></script>
+<link rel="stylesheet" href="style.css?v=20261208e">
+<script src="aggiorna-qui.js?v=20261208e"></script>
+<script src="app.js?v=20261208e"></script>
 </head>
 <body class="home">
 <header><div class="contenitore">
@@ -16,21 +16,46 @@
 <div class="comandi-mobile"><a class="home-btn" href="index.html" aria-label="Torna alla home">⌂ Home</a><button class="menu-btn" aria-label="Apri il menu">Menu</button></div>
 <nav><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="orari.html">Orari messe</a></li><li><a href="avvisi.html">Avvisi ed eventi</a></li><li><a href="storia.html">Chi siamo</a></li><li><a href="offerte.html">Offerte</a></li><li><a href="contatti.html" class="voce-contatti">Contatti</a></li></ul></nav>
 </div></header>
-<section class="hero" style="background-image:url(https://www.diocesi.trieste.it/wp-content/uploads/2020/12/IMMACOLATO-CUORE-DI-MARIA-scaled.jpg)"><div class="contenitore"><h1>Immacolato Cuore di Maria</h1><p>Parrocchia di Trieste · via S. Anastasio</p></div></section>
+<section class="hero" style="background-image:url(https://www.diocesi.trieste.it/wp-content/uploads/2020/12/IMMACOLATO-CUORE-DI-MARIA-scaled.jpg)"><div class="contenitore">
+<span class="etichetta">Parrocchia · Trieste</span>
+<h1>Immacolato Cuore di Maria</h1>
+<p>Una comunità aperta, a due passi dalla Stazione Centrale. Vieni come sei.</p>
+<div class="hero-azioni"><a class="bottone" href="orari.html">⛪ Orari messe</a><a class="bottone vetro" href="#giovani">✨ Per i giovani</a></div>
+</div></section>
 <main><div class="contenitore">
-<section class="scheda liturgia" style="margin-bottom:28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-top-color:#7b3fe4">
-<div><h2 style="margin:0">📖 Liturgia del giorno</h2><p style="margin:4px 0 0">Le letture e il Vangelo di oggi, dal sito della Chiesa Cattolica italiana.</p></div>
-<a class="bottone secondario" data-liturgia href="https://www.chiesacattolica.it/liturgia-del-giorno/" target="_blank" rel="noopener">Leggi le letture di oggi</a>
-</section>
-<section class="scheda" style="margin-bottom:28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-top-color:var(--rosso)">
-<div><h2 style="margin:0">📰 Per approfondire</h2><p style="margin:4px 0 0">Attualità ecclesiale su SettimanaNews, la rivista di teologia Concilium (Queriniana) e il settimanale della Diocesi di Trieste.</p></div>
-<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="bottone" href="https://www.settimananews.it/" target="_blank" rel="noopener">SettimanaNews</a><a class="bottone verde" href="https://www.queriniana.it/concilium" target="_blank" rel="noopener">Concilium</a><a class="bottone oro" href="https://domenicale.diocesi.trieste.it/" target="_blank" rel="noopener">Il Domenicale di San Giusto</a></div>
-</section>
+
+<nav class="tessere" aria-label="Scorciatoie">
+<a class="tessera t1" href="orari.html"><span>⛪</span><strong>Messe</strong><small>Orari e celebrazioni</small></a>
+<a class="tessera t2" href="avvisi.html"><span>📣</span><strong>Avvisi</strong><small>Eventi e novità</small></a>
+<a class="tessera t3" href="storia.html#gruppi"><span>🤝</span><strong>Gruppi</strong><small>Catechesi, Caritas, volontariato</small></a>
+<a class="tessera t4" href="contatti.html"><span>💬</span><strong>Contatti</strong><small>Chiama o scrivici</small></a>
+</nav>
 
 <div class="griglia">
 <section class="scheda"><h2>Orari delle messe</h2><div data-orari></div><p><a href="orari.html">Tutti gli orari →</a></p></section>
 <section class="scheda"><h2>Ultimi avvisi</h2><div data-avvisi="2"></div><p><a href="avvisi.html">Tutti gli avvisi →</a></p></section>
 </div>
+
+<section class="giovani rivela-blocco" id="giovani">
+<div>
+<span class="etichetta">17–20 anni?</span>
+<h2>C’è posto anche per te</h2>
+<p>Metti in gioco il tuo tempo e i tuoi talenti: in parrocchia ci sono i <strong>Giovani esploratori di vita e speranza</strong> e tante occasioni di volontariato, dal <strong>corso di italiano per stranieri</strong> al <strong>gruppo Caritas</strong>, fino alle visite nelle <strong>case di riposo</strong>.</p>
+<div class="hero-azioni"><a class="bottone oro" href="storia.html#gruppi">Scopri i gruppi</a><a class="bottone vetro" href="contatti.html">Scrivici</a></div>
+</div>
+</section>
+
+<div class="due-colonne">
+<section class="scheda liturgia">
+<div><h2 style="margin:0">📖 Liturgia del giorno</h2><p style="margin:4px 0 0">Le letture e il Vangelo di oggi, dal sito della Chiesa Cattolica italiana.</p></div>
+<a class="bottone secondario" data-liturgia href="https://www.chiesacattolica.it/liturgia-del-giorno/" target="_blank" rel="noopener">Leggi le letture di oggi</a>
+</section>
+<section class="scheda" >
+<div><h2 style="margin:0">📰 Per approfondire</h2><p style="margin:4px 0 0">Attualità ecclesiale su SettimanaNews, la rivista di teologia Concilium (Queriniana) e il settimanale della Diocesi di Trieste.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="bottone" href="https://www.settimananews.it/" target="_blank" rel="noopener">SettimanaNews</a><a class="bottone verde" href="https://www.queriniana.it/concilium" target="_blank" rel="noopener">Concilium</a><a class="bottone oro" href="https://domenicale.diocesi.trieste.it/" target="_blank" rel="noopener">Il Domenicale di San Giusto</a></div>
+</section>
+</div>
+
 <section style="margin-top:36px">
 <div><h2>Una comunità dal 1927</h2>
 <p>La nostra parrocchia è nata attorno a una piccola cappella dedicata al Cuore Immacolato di Maria, affidata ai Missionari Clarettiani, i “Padri Spagnoli” dei triestini. La chiesa di oggi, con il suo campanile bianco, è stata consacrata nel 1955.</p>

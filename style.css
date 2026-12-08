@@ -146,3 +146,32 @@ nav a.voce-contatti:hover,nav a.voce-contatti[aria-current]{background:var(--gia
 @media (max-width:760px){.contatto-fisso{right:14px;bottom:14px;padding:12px 16px}}
 .azioni-contatto{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 footer{padding-bottom:80px}
+
+/* Home pensata per i giovani */
+.etichetta{display:inline-block;font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:5px 12px;border-radius:999px;margin-bottom:12px;animation:sali .9s cubic-bezier(.2,.7,.2,1) both}
+.hero p{max-width:560px}
+.hero p::before{display:none}
+.hero-azioni{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;animation:sali .9s .3s cubic-bezier(.2,.7,.2,1) both}
+.bottone.vetro{background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.6);box-shadow:none;backdrop-filter:blur(6px)}
+.tessere{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:-70px 0 36px;position:relative;z-index:2}
+.tessera{display:flex;flex-direction:column;gap:2px;color:#fff;text-decoration:none;padding:20px 18px;border-radius:22px;box-shadow:0 14px 30px rgba(29,36,51,.18);transition:transform .25s,box-shadow .25s}
+.tessera span{font-size:1.9rem;line-height:1;margin-bottom:8px}
+.tessera strong{font-family:"Poppins",system-ui,sans-serif;font-size:1.2rem}
+.tessera small{opacity:.92;font-size:.9rem}
+.tessera:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 22px 40px rgba(29,36,51,.25)}
+.t1{background:linear-gradient(135deg,#1557d0,#7b3fe4)}
+.t2{background:linear-gradient(135deg,#ff7a1a,#e3264a)}
+.t3{background:linear-gradient(135deg,#0b8f6f,#0e9aa7)}
+.t4{background:linear-gradient(135deg,#c026d3,#7b3fe4)}
+.giovani{margin:40px 0;border-radius:28px;padding:36px 30px;color:#fff;background:linear-gradient(125deg,#7b3fe4,#e3264a 55%,#ff7a1a);background-size:180% 180%;animation:respiro 12s ease-in-out infinite alternate;box-shadow:0 20px 45px rgba(227,38,74,.28);position:relative;overflow:hidden}
+.giovani::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.12)}
+.giovani h2{color:#fff;font-size:clamp(1.6rem,4vw,2.2rem);margin:0 0 10px}
+.giovani h2::after{background:#ffc233}
+.giovani p{max-width:640px;margin:0}
+.giovani .etichetta{animation:none}
+.due-colonne{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:10px}
+.due-colonne .scheda{display:flex;flex-direction:column;gap:14px;justify-content:space-between}
+.due-colonne .scheda h2{margin:0}
+@media (max-width:860px){.tessere{grid-template-columns:1fr 1fr;margin-top:-50px}.due-colonne{grid-template-columns:1fr}}
+@media (max-width:420px){.tessera{padding:16px 14px}.tessera strong{font-size:1.05rem}.tessera small{font-size:.8rem}.giovani{padding:28px 22px}}
+.giovani .etichetta{display:table}.due-colonne .scheda .bottone{align-self:flex-start}
