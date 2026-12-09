@@ -183,3 +183,79 @@ footer{padding-bottom:80px}
 .bottone.vaticano{background:#fff;color:#7a5a00;border:2px solid #f5a400;box-shadow:0 4px 12px rgba(245,164,0,.25)}
 .bottone.blu{background:linear-gradient(90deg,#0f3f8c,#1d7fc4);box-shadow:0 4px 12px rgba(15,63,140,.3)}
 .bottone.verde-chiaro{background:#fff;color:#0b7a60;border:2px solid #0e9aa7;box-shadow:0 4px 12px rgba(11,143,111,.2)}
+
+/* ===== Stile classico e vivace (9 dic 2026): senza icone, serif per i titoli ===== */
+:root{--blu:#1d3a6e;--blu-chiaro:#e9eef7;--oro:#b8892b;--rosso:#8e1f2f;--giallo:#d4a73c;--testo:#22262e;--grigio:#5d6270;--sfondo:#fbf7ef;--viola:#5a3473;--verde:#2e6b55}
+body{background:linear-gradient(180deg,#fbf7ef,#f6efe2);font-size:17.5px}
+h1,h2,h3,.marchio strong,.tessera strong{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:0}
+h1{font-size:2.5rem}
+h2{font-size:1.9rem}
+.scheda h2{font-size:1.65rem}
+h3{font-size:1.4rem}
+h2::after{width:64px;height:2px;border-radius:0;background:var(--oro)}
+.giovani h2::after{background:var(--oro)}
+
+/* intestazione: blu notte con filo dorato */
+header{background:rgba(29,58,110,.97);border-bottom:3px solid var(--oro)}
+body.scorrendo header{box-shadow:0 6px 20px rgba(20,30,60,.25)}
+.marchio strong{font-size:1.45rem}
+.marchio small{letter-spacing:.18em}
+nav a{border-radius:4px;font-weight:600;letter-spacing:.02em}
+nav a[aria-current]{background:transparent;box-shadow:inset 0 -2px 0 var(--giallo);border-radius:0}
+nav a:hover{background:rgba(255,255,255,.1);transform:none}
+nav a.voce-contatti{background:var(--oro);color:#fff;border-radius:4px}
+nav a.voce-contatti:hover,nav a.voce-contatti[aria-current]{background:#fff;color:var(--blu);box-shadow:none}
+.home-btn,.menu-btn{border-radius:4px}
+
+/* copertina */
+.hero::before{background:linear-gradient(115deg,rgba(18,36,72,.88),rgba(29,58,110,.6) 50%,rgba(142,31,47,.35));background-size:200% 200%}
+.hero::after{background:none;height:4px;bottom:0;background:linear-gradient(90deg,transparent,var(--oro),transparent)}
+.hero .contenitore{padding-bottom:110px}
+.hero h1{font-weight:700;font-size:clamp(2.6rem,6vw,4.2rem);letter-spacing:.01em}
+.etichetta{border-radius:2px;background:transparent;border:0;border-top:1px solid var(--giallo);border-bottom:1px solid var(--giallo);color:#f3e2b5;letter-spacing:.2em;padding:4px 2px}
+
+/* schede */
+.scheda{border-radius:6px;border:1px solid #e8dfcd;box-shadow:0 6px 18px rgba(40,30,10,.07)}
+.scheda::before{height:4px;background:var(--oro)}
+.griglia .scheda:nth-child(2)::before{background:var(--blu)}
+.scheda.liturgia::before{background:var(--rosso)}
+.scheda:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(29,58,110,.13)}
+.avviso{border-radius:4px;border-left-color:var(--rosso);border:1px solid #ece3d2;border-left:5px solid var(--rosso)}
+.link-enti li{border-radius:4px;border-left-color:var(--oro)}
+
+/* pulsanti: tinte piene, angoli sobri */
+.bottone{border-radius:4px;background:var(--rosso);box-shadow:0 3px 10px rgba(142,31,47,.25);font-weight:700;letter-spacing:.02em;padding:11px 22px}
+.bottone.secondario{background:var(--blu);box-shadow:0 3px 10px rgba(29,58,110,.25)}
+.bottone.viola{background:var(--viola);box-shadow:0 3px 10px rgba(90,52,115,.25)}
+.bottone.oro{background:var(--oro);color:#fff;box-shadow:0 3px 10px rgba(184,137,43,.3)}
+.bottone.verde{background:var(--verde);box-shadow:0 3px 10px rgba(46,107,85,.25)}
+.bottone.blu{background:#2b5797;box-shadow:0 3px 10px rgba(43,87,151,.25)}
+.bottone.vaticano{background:#fff;color:#7a5a12;border:2px solid var(--oro);box-shadow:none}
+.bottone.verde-chiaro{background:#fff;color:var(--verde);border:2px solid var(--verde);box-shadow:none}
+.bottone.vetro{background:transparent;border:1.5px solid #fff}
+.hero .bottone{background:var(--oro);box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.bottone:hover{transform:translateY(-2px);filter:brightness(1.1)}
+
+/* tessere in home, senza icone */
+.tessera{border-radius:6px;padding:22px 20px 20px;border-top:3px solid var(--giallo);box-shadow:0 12px 26px rgba(20,30,60,.18)}
+.tessera strong{font-size:1.6rem;line-height:1.1}
+.tessera small{font-size:.92rem;opacity:.9}
+.tessera:hover{transform:translateY(-5px)}
+.t1{background:linear-gradient(160deg,#1d3a6e,#2b5797)}
+.t2{background:linear-gradient(160deg,#8e1f2f,#b23a48)}
+.t3{background:linear-gradient(160deg,#2e6b55,#3d8a70)}
+.t4{background:linear-gradient(160deg,#5a3473,#7a4c96)}
+
+/* pulsante fisso Contattaci */
+.contatto-fisso{background:var(--rosso);border-radius:4px;box-shadow:0 8px 22px rgba(142,31,47,.35);border:1px solid rgba(255,255,255,.25)}
+
+/* foglio settimanale */
+.foglio::before{background:var(--oro)!important}
+.foglio-icona{border-radius:4px;background:var(--blu);color:#fff;font-weight:800;font-size:1rem;letter-spacing:.08em}
+
+/* foto e piè di pagina */
+.foto,.galleria img,.mappa{border-radius:6px}
+footer{background:#1d3a6e;border-top:3px solid var(--oro)}
+footer::before{display:none}
+footer{padding-top:36px}
+.avviso h3{font-size:1.4rem}
