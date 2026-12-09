@@ -259,39 +259,3 @@ footer{background:#1d3a6e;border-top:3px solid var(--oro)}
 footer::before{display:none}
 footer{padding-top:36px}
 .avviso h3{font-size:1.4rem}
-
-/* ===== Palette calda (9 dic 2026) ===== */
-:root{--blu:#7a2430;--blu-chiaro:#f6e7da;--oro:#c48a2c;--rosso:#a8432a;--giallo:#e0b04a;--testo:#2e231d;--grigio:#6e5f55;--sfondo:#fbf3e6;--viola:#7a3b4e;--verde:#7d6a2e;--terra:#b85c38;--bruno:#5a2a22}
-a{color:#8f3a24}
-body{background:linear-gradient(180deg,#fcf5ea,#f6e9d6)}
-h1,h2,h3{color:var(--bruno)}
-.orario strong{color:#8f3a24}
-header{background:rgba(90,42,34,.97);border-bottom-color:var(--oro)}
-nav a.voce-contatti{background:var(--oro)}
-nav a.voce-contatti:hover,nav a.voce-contatti[aria-current]{background:#fff;color:var(--bruno)}
-.hero::before{background:linear-gradient(115deg,rgba(74,30,22,.88),rgba(122,36,48,.55) 50%,rgba(196,138,44,.3));background-size:200% 200%}
-.etichetta{color:#f6deaa}
-.scheda{border-color:#ecd9c0;box-shadow:0 6px 18px rgba(90,42,34,.08)}
-.griglia .scheda:nth-child(2)::before{background:var(--terra)}
-.scheda.liturgia::before{background:var(--blu)}
-.scheda:hover{box-shadow:0 14px 30px rgba(90,42,34,.15)}
-.avviso{border-color:#efdfc8;border-left-color:var(--terra)}
-.iban{background:var(--blu-chiaro)}
-.bottone{background:var(--terra);box-shadow:0 3px 10px rgba(184,92,56,.28)}
-.bottone.secondario{background:var(--blu);box-shadow:0 3px 10px rgba(122,36,48,.25)}
-.bottone.viola{background:var(--viola);box-shadow:0 3px 10px rgba(122,59,78,.25)}
-.bottone.oro{background:var(--oro)}
-.bottone.verde{background:var(--verde);box-shadow:0 3px 10px rgba(125,106,46,.25)}
-.bottone.blu{background:var(--bruno);box-shadow:0 3px 10px rgba(90,42,34,.25)}
-.bottone.vaticano{color:#7a5212;border-color:var(--oro)}
-.bottone.verde-chiaro{color:var(--verde);border-color:var(--verde)}
-.t1{background:linear-gradient(160deg,#7a2430,#9b3a40)}
-.t2{background:linear-gradient(160deg,#b85c38,#d07a46)}
-.t3{background:linear-gradient(160deg,#a87420,#c9962f)}
-.t4{background:linear-gradient(160deg,#5a2a22,#7a4334)}
-.tessera{box-shadow:0 12px 26px rgba(74,30,22,.2)}
-.contatto-fisso{background:var(--blu);box-shadow:0 8px 22px rgba(122,36,48,.35)}
-.foglio-icona{background:var(--blu)}
-footer{background:#4a221b;color:#ecdccb}
-footer .nota,footer [style*="a9b5cc"]{color:#cdb8a3!important}
-.hero{background-color:#5a2a22}
