@@ -259,3 +259,10 @@ footer{background:#1d3a6e;border-top:3px solid var(--oro)}
 footer::before{display:none}
 footer{padding-top:36px}
 .avviso h3{font-size:1.4rem}
+
+/* Per approfondire: griglia ordinata di pulsanti uguali */
+.approfondimenti{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.link-approf{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:8px 12px;background:#fff;color:var(--blu);border:1.5px solid var(--oro);border-radius:4px;text-decoration:none;font-weight:700;font-size:.95rem;line-height:1.25;transition:background .2s,color .2s,transform .2s}
+.link-approf:hover{background:var(--blu);color:#fff;border-color:var(--blu);transform:translateY(-2px)}
+@media (max-width:360px){.approfondimenti{grid-template-columns:1fr}}
+.link-approf:last-child:nth-child(odd){grid-column:1/-1}
