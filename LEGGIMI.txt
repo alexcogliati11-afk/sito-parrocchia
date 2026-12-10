@@ -8,8 +8,12 @@ Apri il file "aggiorna-qui.js" e modifica solo il testo tra i due accenti gravi 
 - Avvisi: una riga per avviso, nel formato           data | titolo | testo
   Il primo avviso in alto è il più recente. Per togliere un avviso cancella la sua riga.
 
-- Foglio settimanale "In Famiglia": copia il PDF nella cartella foglio/ e in
-  aggiorna-qui.js cambia la riga FOGLIO, nel formato   nome-del-file.pdf | numero e date
+- Foglio settimanale "In Famiglia": basta caricare il PDF nella cartella foglio/
+  chiamandolo  in-famiglia-ANNO-NUMERO.pdf   (es. in-famiglia-2026-36.pdf).
+  Il sito mostra da solo il più recente nella pagina Avvisi e sposta tutti gli
+  altri nella pagina Archivio. La riga FOGLIO in aggiorna-qui.js serve solo per
+  scrivere anche le date (es. N. 36/26 · 13 – 19 dicembre 2026); se non la
+  aggiorni, compare solo il numero.
   Per nascondere il riquadro lascia FOGLIO vuoto: const FOGLIO = ``;
 
 Non serve toccare gli altri file.
@@ -20,5 +24,6 @@ index.html    Home
 orari.html    Orari delle messe, ufficio parrocchiale e mappa
 avvisi.html   Avvisi ed eventi
 storia.html   Chi siamo e storia
+archivio.html Archivio: fogli In Famiglia passati e vecchio sito
 offerte.html  Offerte con IBAN e QR code per il bonifico
 img/          QR code del bonifico (qr-bonifico.png va bene anche per la stampa)

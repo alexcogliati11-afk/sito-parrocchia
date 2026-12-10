@@ -266,3 +266,9 @@ footer{padding-top:36px}
 .link-approf:hover{background:var(--blu);color:#fff;border-color:var(--blu);transform:translateY(-2px)}
 @media (max-width:360px){.approfondimenti{grid-template-columns:1fr}}
 .link-approf:last-child:nth-child(odd){grid-column:1/-1}
+.elenco-fogli{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-bottom:18px}
+.elenco-fogli .link-approf:last-child:nth-child(odd){grid-column:auto}
+header .contenitore{max-width:1180px}
+nav a{white-space:nowrap;padding:8px 11px}
+.marchio strong{white-space:nowrap}
+@media (max-width:1100px) and (min-width:761px){nav a{font-size:.88rem;padding:8px 8px}.marchio strong{font-size:1.25rem}}

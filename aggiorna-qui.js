@@ -7,8 +7,10 @@
          data | titolo | testo
      Gli avvisi più in alto compaiono per primi.
    - Per cancellare un avviso, cancella la sua riga.
-   - FOGLIO "In Famiglia": metti il PDF nella cartella foglio/ e scrivi
-         nome-del-file.pdf | numero e date
+   - FOGLIO "In Famiglia": carica il PDF nella cartella foglio/ col nome
+         in-famiglia-ANNO-NUMERO.pdf  (es. in-famiglia-2026-36.pdf)
+     Il più recente compare in Avvisi, i precedenti vanno da soli in Archivio.
+     Qui sotto, se vuoi, scrivi anche le date:  nome-del-file.pdf | numero e date
    ===================================================================== */
 
 const ORARI_MESSE = `

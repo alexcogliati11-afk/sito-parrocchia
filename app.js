@@ -62,3 +62,58 @@ document.addEventListener('DOMContentLoaded', function () {
   box.querySelector('[data-foglio-link]').href = 'foglio/' + parti[0];
   box.querySelector('[data-foglio-numero]').textContent = parti[1] || '';
 });
+
+// Elenco automatico dei fogli "In Famiglia" presenti nella cartella foglio/
+// I file vanno chiamati in-famiglia-ANNO-NUMERO.pdf (es. in-famiglia-2026-36.pdf).
+// Il più recente è il foglio della settimana; tutti gli altri vanno in Archivio.
+function elencoFogli(cb) {
+  var CHIAVE = 'fogli-v1';
+  try { var c = JSON.parse(sessionStorage.getItem(CHIAVE)); if (c) return cb(c); } catch (e) {}
+  fetch('https://api.github.com/repos/alexcogliati11-afk/sito-parrocchia/contents/foglio')
+    .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+    .then(function (files) {
+      var lista = files.map(function (f) {
+        var m = /^in-famiglia-(\d{4})-(\d+)\.pdf$/i.exec(f.name);
+        return m ? { file: f.name, anno: +m[1], num: +m[2] } : null;
+      }).filter(Boolean).sort(function (a, b) { return (b.anno - a.anno) || (b.num - a.num); });
+      try { sessionStorage.setItem(CHIAVE, JSON.stringify(lista)); } catch (e) {}
+      cb(lista);
+    })
+    .catch(function () { cb(null); });
+}
+function etichettaFoglio(f) { return 'N. ' + f.num + '/' + String(f.anno).slice(2); }
+function fileFOGLIO() {
+  if (typeof FOGLIO === 'undefined' || !FOGLIO.trim()) return null;
+  return FOGLIO.split('|')[0].trim().split('?')[0];
+}
+
+// Avvisi: se nella cartella c'è un foglio più nuovo di quello scritto in FOGLIO, mostra quello
+document.addEventListener('DOMContentLoaded', function () {
+  var box = document.querySelector('[data-foglio]');
+  if (!box) return;
+  elencoFogli(function (lista) {
+    if (!lista || !lista.length) return;
+    var nuovo = lista[0];
+    if (nuovo.file === fileFOGLIO()) return;
+    box.style.display = '';
+    box.querySelector('[data-foglio-link]').href = 'foglio/' + nuovo.file;
+    box.querySelector('[data-foglio-numero]').textContent = etichettaFoglio(nuovo);
+  });
+});
+
+// Archivio: tutti i fogli tranne quello della settimana, divisi per anno
+document.addEventListener('DOMContentLoaded', function () {
+  var box = document.querySelector('[data-archivio-fogli]');
+  if (!box) return;
+  elencoFogli(function (lista) {
+    if (!lista) { box.innerHTML = '<p class="nota">Elenco momentaneamente non disponibile. Riprova più tardi.</p>'; return; }
+    var vecchi = lista.slice(1);
+    if (!vecchi.length) { box.innerHTML = '<p class="nota">Per ora non ci sono fogli precedenti in archivio: il foglio di questa settimana è nella pagina <a href="avvisi.html">Avvisi</a>.</p>'; return; }
+    var html = '', anno = null;
+    vecchi.forEach(function (f) {
+      if (f.anno !== anno) { if (anno !== null) html += '</div>'; anno = f.anno; html += '<h3>' + anno + '</h3><div class="elenco-fogli">'; }
+      html += '<a class="link-approf" href="foglio/' + f.file + '" target="_blank" rel="noopener">In Famiglia ' + etichettaFoglio(f) + '</a>';
+    });
+    box.innerHTML = html + '</div>';
+  });
+});
