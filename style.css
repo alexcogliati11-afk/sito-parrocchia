@@ -1,3 +1,69 @@
+/* Caratteri ospitati sul sito (nessun collegamento a Google) */
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(fonts/nunito-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(fonts/nunito-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/poppins-600-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/poppins-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/poppins-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/poppins-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+  src: url(fonts/cormorant-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+  src: url(fonts/cormorant-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root{--blu:#1557d0;--blu-chiaro:#e3edff;--oro:#ff7a1a;--rosso:#e3264a;--giallo:#ffc233;--testo:#1d2433;--grigio:#5b6475;--sfondo:#fffaf2}
 *{box-sizing:border-box}
 body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--testo);background:var(--sfondo);line-height:1.6;font-size:18px}
@@ -185,7 +251,7 @@ footer{padding-bottom:80px}
 .bottone.verde-chiaro{background:#fff;color:#0b7a60;border:2px solid #0e9aa7;box-shadow:0 4px 12px rgba(11,143,111,.2)}
 
 /* ===== Stile classico e vivace (9 dic 2026): senza icone, serif per i titoli ===== */
-:root{--blu:#1d3a6e;--blu-chiaro:#e9eef7;--oro:#b8892b;--rosso:#8e1f2f;--giallo:#d4a73c;--testo:#22262e;--grigio:#5d6270;--sfondo:#fbf7ef;--viola:#5a3473;--verde:#2e6b55}
+:root{--blu:#1d3a6e;--blu-chiaro:#e9eef7;--oro:#b8892b;--oro-scuro:#8c6a1d;--rosso:#8e1f2f;--giallo:#d4a73c;--testo:#22262e;--grigio:#5d6270;--sfondo:#fbf7ef;--viola:#5a3473;--verde:#2e6b55}
 body{background:linear-gradient(180deg,#fbf7ef,#f6efe2);font-size:17.5px}
 h1,h2,h3,.marchio strong,.tessera strong{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:0}
 h1{font-size:2.5rem}
@@ -203,7 +269,7 @@ body.scorrendo header{box-shadow:0 6px 20px rgba(20,30,60,.25)}
 nav a{border-radius:4px;font-weight:600;letter-spacing:.02em}
 nav a[aria-current]{background:transparent;box-shadow:inset 0 -2px 0 var(--giallo);border-radius:0}
 nav a:hover{background:rgba(255,255,255,.1);transform:none}
-nav a.voce-contatti{background:var(--oro);color:#fff;border-radius:4px}
+nav a.voce-contatti{background:var(--oro-scuro);color:#fff;border-radius:4px}
 nav a.voce-contatti:hover,nav a.voce-contatti[aria-current]{background:#fff;color:var(--blu);box-shadow:none}
 .home-btn,.menu-btn{border-radius:4px}
 
@@ -227,13 +293,13 @@ nav a.voce-contatti:hover,nav a.voce-contatti[aria-current]{background:#fff;colo
 .bottone{border-radius:4px;background:var(--rosso);box-shadow:0 3px 10px rgba(142,31,47,.25);font-weight:700;letter-spacing:.02em;padding:11px 22px}
 .bottone.secondario{background:var(--blu);box-shadow:0 3px 10px rgba(29,58,110,.25)}
 .bottone.viola{background:var(--viola);box-shadow:0 3px 10px rgba(90,52,115,.25)}
-.bottone.oro{background:var(--oro);color:#fff;box-shadow:0 3px 10px rgba(184,137,43,.3)}
+.bottone.oro{background:var(--oro-scuro);color:#fff;box-shadow:0 3px 10px rgba(184,137,43,.3)}
 .bottone.verde{background:var(--verde);box-shadow:0 3px 10px rgba(46,107,85,.25)}
 .bottone.blu{background:#2b5797;box-shadow:0 3px 10px rgba(43,87,151,.25)}
 .bottone.vaticano{background:#fff;color:#7a5a12;border:2px solid var(--oro);box-shadow:none}
 .bottone.verde-chiaro{background:#fff;color:var(--verde);border:2px solid var(--verde);box-shadow:none}
 .bottone.vetro{background:transparent;border:1.5px solid #fff}
-.hero .bottone{background:var(--oro);box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.hero .bottone{background:var(--oro-scuro);box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .bottone:hover{transform:translateY(-2px);filter:brightness(1.1)}
 
 /* tessere in home, senza icone */
@@ -272,3 +338,11 @@ header .contenitore{max-width:1180px}
 nav a{white-space:nowrap;padding:8px 11px}
 .marchio strong{white-space:nowrap}
 @media (max-width:1100px) and (min-width:761px){nav a{font-size:.88rem;padding:8px 8px}.marchio strong{font-size:1.25rem}}
+/* PageSpeed: immagini con dimensioni dichiarate ma proporzioni libere */
+.foto,.qr{height:auto}
+/* PageSpeed: avvisi e orari vengono inseriti dallo script; il piè di pagina parte fuori schermo così non "salta" */
+main{min-height:70vh}
+/* tessere: niente scorrimento orizzontale sui telefoni */
+.tessere{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:860px){.tessere{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tessera small{white-space:normal;overflow-wrap:anywhere}

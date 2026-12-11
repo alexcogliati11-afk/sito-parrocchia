@@ -1,10 +1,16 @@
+// Gli script sono in fondo alla pagina: la pagina è già pronta, quindi si
+// riempie subito (prima che venga mostrata), senza spostamenti del contenuto.
+function pronto(fn) {
+  if (document.readyState === "loading" && !document.querySelector("footer")) document.addEventListener("DOMContentLoaded", fn);
+  else fn();
+}
 function righe(testo) {
   return testo.split("\n").map(r => r.trim()).filter(r => r && !r.startsWith("#"));
 }
 function esc(s) {
   return s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 }
-document.addEventListener("DOMContentLoaded", () => {
+pronto( () => {
   document.querySelectorAll("[data-orari]").forEach(el => {
     el.innerHTML = righe(ORARI_MESSE).map(r => {
       const [quando, ore] = r.split("|").map(s => s.trim());
@@ -30,7 +36,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // Link "Liturgia del giorno": punta sempre alla data di oggi
-document.addEventListener('DOMContentLoaded', function () {
+pronto( function () {
   var d = new Date();
   var data = d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0');
   document.querySelectorAll('a[data-liturgia]').forEach(function (a) {
@@ -39,7 +45,7 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 // Effetti: intestazione che si riduce e comparsa dei blocchi allo scorrimento
-document.addEventListener('DOMContentLoaded', function () {
+pronto( function () {
   var aggiorna = function () { document.body.classList.toggle('scorrendo', window.scrollY > 30); };
   window.addEventListener('scroll', aggiorna, { passive: true }); aggiorna();
   if (!('IntersectionObserver' in window)) return;
@@ -54,7 +60,7 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 // Foglio settimanale "In Famiglia"
-document.addEventListener('DOMContentLoaded', function () {
+pronto( function () {
   var box = document.querySelector('[data-foglio]');
   if (!box) return;
   if (typeof FOGLIO === 'undefined' || !FOGLIO.trim()) { box.style.display = 'none'; return; }
@@ -88,7 +94,7 @@ function fileFOGLIO() {
 }
 
 // Avvisi: se nella cartella c'è un foglio più nuovo di quello scritto in FOGLIO, mostra quello
-document.addEventListener('DOMContentLoaded', function () {
+pronto( function () {
   var box = document.querySelector('[data-foglio]');
   if (!box) return;
   elencoFogli(function (lista) {
@@ -102,7 +108,7 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 // Archivio: tutti i fogli tranne quello della settimana, divisi per anno
-document.addEventListener('DOMContentLoaded', function () {
+pronto( function () {
   var box = document.querySelector('[data-archivio-fogli]');
   if (!box) return;
   elencoFogli(function (lista) {
