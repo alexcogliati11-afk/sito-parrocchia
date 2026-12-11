@@ -23,7 +23,7 @@ pronto( () => {
     const link = extra.find(x => /^https?:\/\//.test(x));
     const img = extra.find(x => /^img\/[\w.\-]+\.(webp|jpe?g|png)$/i.test(x));
     const l = link ? ` <a href="${esc(link)}" target="_blank" rel="noopener">Leggi tutto →</a>` : "";
-    const f = img ? `<a class="avviso-img" href="${esc(img)}" target="_blank" rel="noopener"><img src="${esc(img)}" alt="Locandina: ${esc(titolo || "")}" width="600" height="831" loading="lazy" decoding="async"></a>` : "";
+    const f = img ? `<a class="avviso-img" href="${esc(img)}"><img src="${esc(img)}" alt="Locandina: ${esc(titolo || "")}" width="600" height="831" loading="lazy" decoding="async"></a>` : "";
     return `<article class="avviso"><time>${esc(data || "")}</time><h3>${esc(titolo || "")}</h3><p>${esc(testo || "")}${l}</p>${f}</article>`;
   };
   document.querySelectorAll("[data-avvisi]").forEach(el => {
@@ -129,7 +129,7 @@ pronto( function () {
     var html = '', anno = null;
     vecchi.forEach(function (f) {
       if (f.anno !== anno) { if (anno !== null) html += '</div>'; anno = f.anno; html += '<h3>' + anno + '</h3><div class="elenco-fogli">'; }
-      html += '<a class="link-approf" href="foglio/' + f.file + '" target="_blank" rel="noopener">In Famiglia ' + etichettaFoglio(f) + '</a>';
+      html += '<a class="link-approf" href="foglio/' + f.file + '">In Famiglia ' + etichettaFoglio(f) + '</a>';
     });
     box.innerHTML = html + '</div>';
   });
