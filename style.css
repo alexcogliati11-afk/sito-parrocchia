@@ -355,3 +355,5 @@ main{min-height:70vh}
 .in-evidenza .bottone{background:#fff;color:var(--rosso);box-shadow:0 4px 14px rgba(0,0,0,.2)}
 .avviso-img{display:block;margin-top:12px;max-width:320px}
 .avviso-img img{display:block;width:100%;height:auto;border-radius:4px;border:1px solid #ece3d2}
+.lettore-barra{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:8px}
+.lettore-pagine canvas{display:block;width:100%;max-width:900px;height:auto;margin:0 auto 16px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.12)}
