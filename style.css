@@ -366,3 +366,10 @@ main{min-height:70vh}
 .testimoni{display:grid;gap:22px;margin-top:24px}
 .testimone-scheda h2{margin:4px 0 10px}
 .etichetta-testimone{display:block;font-family:"Nunito",system-ui,sans-serif;font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--oro-scuro)}
+/* Link nel testo: colore deciso e sottolineatura, così non si confondono col testo normale */
+main a:not([class]),.link-enti a{color:#1f5bb5;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:rgba(31,91,181,.45);border-radius:2px;transition:color .2s,background .2s,text-decoration-color .2s}
+main a:not([class]):hover,.link-enti a:hover,main a:not([class]):focus-visible,.link-enti a:focus-visible{color:var(--rosso);text-decoration-color:var(--rosso);background:rgba(212,167,60,.18)}
+.in-evidenza p a:not([class]){color:#fff;text-decoration-color:var(--giallo)}
+.in-evidenza p a:not([class]):hover{color:#ffe7a8;text-decoration-color:#ffe7a8;background:rgba(255,255,255,.12)}
+footer a:not([class]){color:#fff;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--giallo)}
+footer a:not([class]):hover,footer a:not([class]):focus-visible{color:#ffe7a8}
