@@ -6,8 +6,10 @@
    - AVVISI: una riga per avviso, nel formato
          data | titolo | testo
      Se vuoi un link, aggiungi in fondo:   | indirizzo web
+     Se vuoi un'immagine (locandina), aggiungi in fondo:   | img/nome-file.webp
      Gli avvisi più in alto compaiono per primi.
    - Per cancellare un avviso, cancella la sua riga.
+   - Per metterlo in Archivio, sposta la sua riga in ARCHIVIO_EVENTI (in fondo).
    - FOGLIO "In Famiglia": carica il PDF nella cartella foglio/ col nome
          in-famiglia-ANNO-NUMERO.pdf  (es. in-famiglia-2026-36.pdf)
      Il più recente compare in Avvisi, i precedenti vanno da soli in Archivio.
@@ -31,6 +33,12 @@ Avvento 2026 | Dona una notte al caldo | La Diocesi e la Caritas dedicano la cam
 11 dicembre 2026 | Scuola di Teologia per tutti | Alle 18 in Seminario: “L’avventura della fede” – il Vangelo secondo Giovanni. Relatore don Stefano Romanello.
 12 dicembre 2026 | Recita natalizia | Alle ore 10 recita natalizia della Scuola dell’Infanzia della Beata Vergine.
 13 dicembre 2026 | Terza domenica di Avvento | La santa Messa delle ore 10 sarà animata dai bambini del catechismo.
+14 – 16 dicembre 2026 | Mercatino parrocchiale di Natale | Lunedì 14 dicembre dalle 8.30 alle 12.00 e dalle 15.00 alle 17.30; martedì 15 e mercoledì 16 dicembre dalle 8.30 alle 12.00. | img/mercatino-natale-2026.webp
 Dal 17 gennaio 2027 | Percorso diocesano per i fidanzati | Per le coppie che si preparano al matrimonio cristiano: ogni domenica alle 18 nei locali della parrocchia di San Giacomo (Campo S. Giacomo 10), fino a Pasqua. Informazioni: pastoralefamiglia@diocesi.trieste.it | https://www.diocesi.trieste.it/blog/2026/12/11/al-via-un-percorso-diocesano-per-i-fidanzati/
 6 dicembre 2026 | Benvenuti nel nuovo sito | Da oggi la parrocchia ha un sito dove trovare orari delle messe, avvisi ed eventi. Tornate a trovarci!
+`;
+
+/* ARCHIVIO_EVENTI: avvisi di eventi passati, stesso formato degli AVVISI.
+   Compaiono nella pagina Archivio, i più in alto per primi. */
+const ARCHIVIO_EVENTI = `
 `;

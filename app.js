@@ -18,14 +18,24 @@ pronto( () => {
     }).join("");
   });
   document.querySelectorAll("[data-ufficio]").forEach(el => { el.textContent = ORARIO_UFFICIO; });
+  const avviso = r => {
+    const [data, titolo, testo, ...extra] = r.split("|").map(s => s.trim());
+    const link = extra.find(x => /^https?:\/\//.test(x));
+    const img = extra.find(x => /^img\/[\w.\-]+\.(webp|jpe?g|png)$/i.test(x));
+    const l = link ? ` <a href="${esc(link)}" target="_blank" rel="noopener">Leggi tutto →</a>` : "";
+    const f = img ? `<a class="avviso-img" href="${esc(img)}"><img src="${esc(img)}" alt="Locandina: ${esc(titolo || "")}" width="600" height="831" loading="lazy" decoding="async"></a>` : "";
+    return `<article class="avviso"><time>${esc(data || "")}</time><h3>${esc(titolo || "")}</h3><p>${esc(testo || "")}${l}</p>${f}</article>`;
+  };
   document.querySelectorAll("[data-avvisi]").forEach(el => {
     const max = parseInt(el.dataset.avvisi) || 999;
     const lista = righe(AVVISI).slice(0, max);
-    el.innerHTML = lista.length ? lista.map(r => {
-      const [data, titolo, testo, link] = r.split("|").map(s => s.trim());
-      const l = /^https?:\/\//.test(link || "") ? ` <a href="${esc(link)}" target="_blank" rel="noopener">Leggi tutto →</a>` : "";
-      return `<article class="avviso"><time>${esc(data || "")}</time><h3>${esc(titolo || "")}</h3><p>${esc(testo || "")}${l}</p></article>`;
-    }).join("") : "<p>Al momento non ci sono avvisi.</p>";
+    el.innerHTML = lista.length ? lista.map(avviso).join("") : "<p>Al momento non ci sono avvisi.</p>";
+  });
+  document.querySelectorAll("[data-archivio-eventi]").forEach(el => {
+    const lista = typeof ARCHIVIO_EVENTI === "undefined" ? [] : righe(ARCHIVIO_EVENTI);
+    const box = el.closest("section");
+    if (!lista.length) { if (box) box.hidden = true; return; }
+    el.innerHTML = lista.map(avviso).join("");
   });
   const t = document.querySelector(".menu-btn");
   if (t) t.addEventListener("click", () => document.body.classList.toggle("menu-aperto"));
@@ -119,7 +129,7 @@ pronto( function () {
     var html = '', anno = null;
     vecchi.forEach(function (f) {
       if (f.anno !== anno) { if (anno !== null) html += '</div>'; anno = f.anno; html += '<h3>' + anno + '</h3><div class="elenco-fogli">'; }
-      html += '<a class="link-approf" href="foglio/' + f.file + '" target="_blank" rel="noopener">In Famiglia ' + etichettaFoglio(f) + '</a>';
+      html += '<a class="link-approf" href="foglio/' + f.file + '">In Famiglia ' + etichettaFoglio(f) + '</a>';
     });
     box.innerHTML = html + '</div>';
   });
