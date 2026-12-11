@@ -346,3 +346,10 @@ main{min-height:70vh}
 .tessere{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:860px){.tessere{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .tessera small{white-space:normal;overflow-wrap:anywhere}
+.in-evidenza{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;margin:28px 0 8px;padding:26px 28px;border-radius:6px;background:linear-gradient(120deg,var(--viola),var(--rosso));color:#fff;box-shadow:0 12px 26px rgba(90,52,115,.22);border-left:6px solid var(--giallo)}
+.in-evidenza>div{flex:1 1 320px}
+.in-evidenza h2{color:#fff;margin:4px 0 8px}
+.in-evidenza h2::after{display:none}
+.in-evidenza p{margin:0;color:#fff}
+.etichetta-evidenza{display:block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#ffe7a8}
+.in-evidenza .bottone{background:#fff;color:var(--rosso);box-shadow:0 4px 14px rgba(0,0,0,.2)}
