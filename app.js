@@ -139,8 +139,32 @@ pronto( function () {
   });
 });
 
+
 // Riquadri "In evidenza" a scadenza: data-fino="AAAA-MM-GG" (ultimo giorno incluso)
 pronto( function () {
   var d = new Date(), oggi = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   document.querySelectorAll('[data-fino]').forEach(function (el) { if (oggi > el.dataset.fino) el.remove(); });
+});
+
+// Rubrica Testimoni (testimoni.js, aggiornato in automatico da SettimanaNews)
+var MESI = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+function dataIt(s) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? (+m[3]) + ' ' + MESI[+m[2] - 1] + ' ' + m[1] : ''; }
+function fonte(t) { return 'SettimanaNews' + (t.data ? ', ' + dataIt(t.data) : ''); }
+pronto( function () {
+  if (typeof TESTIMONI === 'undefined' || !TESTIMONI.length) return;
+  var t = TESTIMONI[0], box = document.querySelector('[data-testimone-home]');
+  if (box) {
+    box.querySelector('[data-t-titolo]').textContent = t.titolo;
+    box.querySelector('[data-t-link]').href = t.url;
+    box.querySelector('[data-t-testo]').textContent = t.home || ('Il nuovo profilo' + (t.autore ? ' di ' + t.autore : '') + ' su ' + fonte(t) + '.');
+  }
+  var el = document.querySelector('[data-testimoni]');
+  if (el) el.innerHTML = TESTIMONI.map(function (t) {
+    var testa = t.sottotitolo || 'Profili · SettimanaNews';
+    return '<article class="scheda testimone-scheda"><span class="etichetta-testimone">' + esc(testa) + '</span>' +
+      '<h2>' + esc(t.nome || t.titolo) + '</h2>' +
+      (t.testo ? '<p>' + esc(t.testo) + '</p>' : '') +
+      '<p class="nota">' + (t.nome ? '“' + esc(t.titolo) + '”, ' : '') + (t.autore ? 'di ' + esc(t.autore) + ' · ' : '') + esc(t.nome ? fonte(t) : dataIt(t.data)) + '</p>' +
+      '<p><a class="bottone secondario" href="' + esc(t.url) + '">Leggi il profilo</a></p></article>';
+  }).join('');
 });
