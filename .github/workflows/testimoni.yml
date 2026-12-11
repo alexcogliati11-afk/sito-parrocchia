@@ -1,0 +1,23 @@
+name: Testimoni da SettimanaNews
+on:
+  schedule:
+    - cron: "17 6 * * *"   # circa 7:17 a Trieste
+    - cron: "17 16 * * *"  # circa 17:17 a Trieste
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: testimoni
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Cerca nuovi profili
+        run: python3 .github/scripts/testimoni.py
+      - name: Pubblica se ci sono novità
+        run: |
+          if git diff --quiet; then echo "Nessun nuovo profilo"; exit 0; fi
+          git config user.name "Aggiornamento automatico"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Testimoni: nuovo profilo da SettimanaNews"
+          git push
