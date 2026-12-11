@@ -22,8 +22,9 @@ pronto( () => {
     const max = parseInt(el.dataset.avvisi) || 999;
     const lista = righe(AVVISI).slice(0, max);
     el.innerHTML = lista.length ? lista.map(r => {
-      const [data, titolo, testo] = r.split("|").map(s => s.trim());
-      return `<article class="avviso"><time>${esc(data || "")}</time><h3>${esc(titolo || "")}</h3><p>${esc(testo || "")}</p></article>`;
+      const [data, titolo, testo, link] = r.split("|").map(s => s.trim());
+      const l = /^https?:\/\//.test(link || "") ? ` <a href="${esc(link)}" target="_blank" rel="noopener">Leggi tutto →</a>` : "";
+      return `<article class="avviso"><time>${esc(data || "")}</time><h3>${esc(titolo || "")}</h3><p>${esc(testo || "")}${l}</p></article>`;
     }).join("") : "<p>Al momento non ci sono avvisi.</p>";
   });
   const t = document.querySelector(".menu-btn");

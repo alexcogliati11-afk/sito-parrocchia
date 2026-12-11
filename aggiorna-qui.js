@@ -5,6 +5,7 @@
    - Scrivi solo tra i due accenti gravi ` ... `
    - AVVISI: una riga per avviso, nel formato
          data | titolo | testo
+     Se vuoi un link, aggiungi in fondo:   | indirizzo web
      Gli avvisi più in alto compaiono per primi.
    - Per cancellare un avviso, cancella la sua riga.
    - FOGLIO "In Famiglia": carica il PDF nella cartella foglio/ col nome
@@ -30,5 +31,6 @@ Avvento 2026 | Dona una notte al caldo | La Diocesi e la Caritas dedicano la cam
 11 dicembre 2026 | Scuola di Teologia per tutti | Alle 18 in Seminario: “L’avventura della fede” – il Vangelo secondo Giovanni. Relatore don Stefano Romanello.
 12 dicembre 2026 | Recita natalizia | Alle ore 10 recita natalizia della Scuola dell’Infanzia della Beata Vergine.
 13 dicembre 2026 | Terza domenica di Avvento | La santa Messa delle ore 10 sarà animata dai bambini del catechismo.
+Dal 17 gennaio 2027 | Percorso diocesano per i fidanzati | Per le coppie che si preparano al matrimonio cristiano: ogni domenica alle 18 nei locali della parrocchia di San Giacomo (Campo S. Giacomo 10), fino a Pasqua. Informazioni: pastoralefamiglia@diocesi.trieste.it | https://www.diocesi.trieste.it/blog/2026/12/11/al-via-un-percorso-diocesano-per-i-fidanzati/
 6 dicembre 2026 | Benvenuti nel nuovo sito | Da oggi la parrocchia ha un sito dove trovare orari delle messe, avvisi ed eventi. Tornate a trovarci!
 `;
