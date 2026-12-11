@@ -1,5 +1,5 @@
 """Controlla la sezione Profili di SettimanaNews e aggiunge i nuovi profili
-in cima a testimoni.js. Usa solo titolo, autore, data e link (nessun testo copiato).
+in cima a testimoni.js. Usa solo titolo, data e link (nessun testo copiato).
 Uso: python testimoni.py [--dal AAAA-MM-GG] [--prova]"""
 import html, json, re, sys, urllib.request
 
@@ -32,14 +32,8 @@ def dettagli(url):
     if not data:
         m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', p)
         data = m.group(1) if m else ""
-    autore = meta(p, "author", "twitter:data1")
-    if not autore:
-        m = re.search(r'"author"\s*:\s*(?:\[\s*)?\{[^{}]*?"name"\s*:\s*"([^"]+)"', p)
-        autore = html.unescape(m.group(1)) if m else ""
-    if not autore:
-        m = re.search(r'rel=["\']author["\'][^>]*>([^<]+)<', p)
-        autore = html.unescape(m.group(1)).strip() if m else ""
-    return {"titolo": titolo, "autore": autore, "data": data[:10], "url": url}
+    # Niente autore: nei metadati del sito c'è chi ha caricato l'articolo, non chi l'ha scritto.
+    return {"titolo": titolo, "data": data[:10], "url": url}
 
 
 def leggi():
