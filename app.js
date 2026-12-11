@@ -23,7 +23,7 @@ pronto( () => {
     const link = extra.find(x => /^https?:\/\//.test(x));
     const img = extra.find(x => /^img\/[\w.\-]+\.(webp|jpe?g|png)$/i.test(x));
     const l = link ? ` <a href="${esc(link)}" target="_blank" rel="noopener">Leggi tutto →</a>` : "";
-    const f = img ? `<a class="avviso-img" href="${esc(img)}"><img src="${esc(img)}" alt="Locandina: ${esc(titolo || "")}" width="600" height="831" loading="lazy" decoding="async"></a>` : "";
+    const f = img ? `<div class="avviso-img"><img src="${esc(img)}" alt="Locandina: ${esc(titolo || "")}" width="600" height="831" loading="lazy" decoding="async"></div>` : "";
     return `<article class="avviso"><time>${esc(data || "")}</time><h3>${esc(titolo || "")}</h3><p>${esc(testo || "")}${l}</p>${f}</article>`;
   };
   document.querySelectorAll("[data-avvisi]").forEach(el => {
@@ -70,13 +70,17 @@ pronto( function () {
   });
 });
 
-// Foglio settimanale "In Famiglia"
+// Foglio settimanale "In Famiglia": si legge dentro il sito (leggi.html), col pulsante "Torna al sito"
+function linkFoglio(nome) {
+  var p = nome.split('?'), v = /(?:^|&)v=([\w.-]+)/.exec(p[1] || '');
+  return 'leggi.html?f=' + encodeURIComponent(p[0]) + (v ? '&v=' + v[1] : '');
+}
 pronto( function () {
   var box = document.querySelector('[data-foglio]');
   if (!box) return;
   if (typeof FOGLIO === 'undefined' || !FOGLIO.trim()) { box.style.display = 'none'; return; }
   var parti = FOGLIO.split('|').map(function (s) { return s.trim(); });
-  box.querySelector('[data-foglio-link]').href = 'foglio/' + parti[0];
+  box.querySelector('[data-foglio-link]').href = linkFoglio(parti[0]);
   box.querySelector('[data-foglio-numero]').textContent = parti[1] || '';
 });
 
@@ -113,7 +117,7 @@ pronto( function () {
     var nuovo = lista[0];
     if (nuovo.file === fileFOGLIO()) return;
     box.style.display = '';
-    box.querySelector('[data-foglio-link]').href = 'foglio/' + nuovo.file;
+    box.querySelector('[data-foglio-link]').href = linkFoglio(nuovo.file);
     box.querySelector('[data-foglio-numero]').textContent = etichettaFoglio(nuovo);
   });
 });
@@ -129,7 +133,7 @@ pronto( function () {
     var html = '', anno = null;
     vecchi.forEach(function (f) {
       if (f.anno !== anno) { if (anno !== null) html += '</div>'; anno = f.anno; html += '<h3>' + anno + '</h3><div class="elenco-fogli">'; }
-      html += '<a class="link-approf" href="foglio/' + f.file + '">In Famiglia ' + etichettaFoglio(f) + '</a>';
+      html += '<a class="link-approf" href="' + linkFoglio(f.file) + '">In Famiglia ' + etichettaFoglio(f) + '</a>';
     });
     box.innerHTML = html + '</div>';
   });
