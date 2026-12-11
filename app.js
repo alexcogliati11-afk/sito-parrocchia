@@ -138,3 +138,9 @@ pronto( function () {
     box.innerHTML = html + '</div>';
   });
 });
+
+// Riquadri "In evidenza" a scadenza: data-fino="AAAA-MM-GG" (ultimo giorno incluso)
+pronto( function () {
+  var d = new Date(), oggi = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  document.querySelectorAll('[data-fino]').forEach(function (el) { if (oggi > el.dataset.fino) el.remove(); });
+});
