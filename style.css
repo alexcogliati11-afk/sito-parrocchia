@@ -373,3 +373,5 @@ main a:not([class]):hover,.link-enti a:hover,main a:not([class]):focus-visible,.
 .in-evidenza p a:not([class]):hover{color:#ffe7a8;text-decoration-color:#ffe7a8;background:rgba(255,255,255,.12)}
 footer a:not([class]){color:#fff;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--giallo)}
 footer a:not([class]):hover,footer a:not([class]):focus-visible{color:#ffe7a8}
+.dona-carta{text-align:center;margin:22px 0 30px}.dona-carta .bottone{font-size:1.15rem;padding:14px 34px}
+.titolo-bonifico{margin-top:10px}
