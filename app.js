@@ -168,3 +168,17 @@ pronto( function () {
       '<p><a class="bottone secondario" href="' + esc(t.url) + '">Leggi il profilo</a></p></article>';
   }).join('');
 });
+
+// Notizie dalla Diocesi di Trieste (diocesi.js, aggiornato in automatico)
+pronto( function () {
+  var box = document.querySelector('[data-diocesi]');
+  if (!box || typeof DIOCESI === 'undefined' || !DIOCESI.length) return;
+  box.querySelector('[data-diocesi-elenco]').innerHTML = DIOCESI.map(function (n) {
+    var foto = n.immagine ? '<img src="' + esc(n.immagine) + '" alt="" width="480" height="320" loading="lazy" decoding="async">' : '<span class="notizia-senza-foto"></span>';
+    return '<a class="notizia" href="' + esc(n.url) + '">' + foto + '<span class="notizia-corpo">' +
+      (n.data ? '<time datetime="' + esc(n.data) + '">' + esc(dataIt(n.data)) + '</time>' : '') +
+      '<strong>' + esc(n.titolo) + '</strong>' + (n.estratto ? '<small>' + esc(n.estratto) + '</small>' : '') +
+      '<span class="notizia-leggi">Leggi la notizia</span></span></a>';
+  }).join('');
+  box.hidden = false;
+});
