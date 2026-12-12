@@ -380,3 +380,28 @@ footer a:not([class]):hover,footer a:not([class]):focus-visible{color:#ffe7a8}
 .dona-qr{text-align:center;font-size:.85rem;color:#ffe3a3;font-weight:700}.dona-qr img{display:block;width:180px;height:180px;background:#fff;padding:10px;border-radius:12px;border:4px solid #ffc233;margin:0 auto 8px}
 @media (max-width:600px){.dona-carta{text-align:center}.dona-qr{display:none}}
 .titolo-bonifico{margin-top:10px}
+/* Notizie dalla Diocesi di Trieste (home, da diocesi.js) */
+.dalla-diocesi{margin:40px 0 8px}
+.dalla-diocesi-testa{display:flex;align-items:flex-end;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;margin-bottom:16px}
+.dalla-diocesi-testa h2{margin:2px 0 0}
+.dalla-diocesi .etichetta-evidenza{color:var(--oro-scuro)}
+.link-tutte{font-weight:700;color:#1f5bb5;text-decoration:underline;text-underline-offset:3px}
+.notizie-diocesi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:16px}
+.notizia{display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden;color:var(--testo);text-decoration:none;box-shadow:0 8px 24px rgba(29,36,51,.09);border-top:5px solid var(--rosso);transition:transform .25s,box-shadow .25s}
+.notizia:nth-child(2){border-top-color:var(--blu)}.notizia:nth-child(3){border-top-color:var(--verde)}.notizia:nth-child(4){border-top-color:var(--viola)}
+.notizia:hover,.notizia:focus-visible{transform:translateY(-3px);box-shadow:0 16px 34px rgba(29,58,110,.16)}
+.notizia img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--blu-chiaro)}
+.notizia-senza-foto{display:none}
+.notizia-corpo{display:flex;flex-direction:column;gap:6px;padding:16px 18px 18px;flex:1}
+.notizia time{font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--oro-scuro)}
+.notizia strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.22rem;line-height:1.2;color:var(--blu)}
+.notizia small{font-size:.92rem;color:var(--grigio);line-height:1.45;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.notizia-leggi{margin-top:auto;padding-top:6px;font-weight:700;color:var(--rosso);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:600px){
+  .notizia{flex-direction:row}
+  .notizia img{width:34%;height:auto;aspect-ratio:auto;align-self:stretch;flex-shrink:0}
+  .notizia-corpo{padding:12px 14px}
+  .notizia strong{font-size:1.15rem}
+  .notizia small{display:none}
+  .notizia-leggi{font-size:.9rem}
+}

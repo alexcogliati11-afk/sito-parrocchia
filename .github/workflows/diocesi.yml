@@ -1,0 +1,32 @@
+name: Notizie dalla Diocesi di Trieste
+on:
+  schedule:
+    - cron: "27 6 * * *"   # circa 7:27 a Trieste
+    - cron: "27 11 * * *"  # circa 12:27 a Trieste
+    - cron: "27 16 * * *"  # circa 17:27 a Trieste
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/scripts/diocesi.py"
+      - ".github/workflows/diocesi.yml"
+permissions:
+  contents: write
+concurrency: diocesi
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Prepara
+        run: pip install --quiet pillow
+      - name: Leggi le notizie in evidenza
+        run: python3 .github/scripts/diocesi.py
+      - name: Pubblica se ci sono novità
+        if: github.event_name != 'pull_request'
+        run: |
+          git add -A diocesi.js img/diocesi
+          if git diff --cached --quiet; then echo "Nessuna novità"; exit 0; fi
+          git config user.name "Aggiornamento automatico"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Notizie dalla Diocesi di Trieste: aggiornamento"
+          git pull --rebase --quiet && git push
