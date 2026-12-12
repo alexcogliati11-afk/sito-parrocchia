@@ -373,5 +373,10 @@ main a:not([class]):hover,.link-enti a:hover,main a:not([class]):focus-visible,.
 .in-evidenza p a:not([class]):hover{color:#ffe7a8;text-decoration-color:#ffe7a8;background:rgba(255,255,255,.12)}
 footer a:not([class]){color:#fff;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--giallo)}
 footer a:not([class]):hover,footer a:not([class]):focus-visible{color:#ffe7a8}
-.dona-carta{text-align:center;margin:22px 0 30px}.dona-carta .bottone{font-size:1.15rem;padding:14px 34px}
+.dona-carta{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:22px 0 30px;padding:28px;border-radius:14px;color:#fff;background:linear-gradient(120deg,#1557d0,#7b3fe4);box-shadow:0 10px 30px rgba(21,87,208,.25);position:relative;overflow:hidden}
+.dona-carta::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#ff7a1a,#e3264a)}
+.dona-carta h2{color:#fff;margin-top:0}.dona-carta .nota{color:#e6ddff}.dona-testo{flex:1 1 300px}
+.bottone.dona-btn{background:linear-gradient(90deg,#ff7a1a,#e3264a);color:#fff;font-size:1.15rem;padding:14px 34px;border-radius:999px;box-shadow:0 6px 16px rgba(227,38,74,.4)}
+.dona-qr{text-align:center;font-size:.85rem;color:#ffe3a3;font-weight:700}.dona-qr img{display:block;width:180px;height:180px;background:#fff;padding:10px;border-radius:12px;border:4px solid #ffc233;margin:0 auto 8px}
+@media (max-width:600px){.dona-carta{text-align:center}.dona-qr{display:none}}
 .titolo-bonifico{margin-top:10px}
