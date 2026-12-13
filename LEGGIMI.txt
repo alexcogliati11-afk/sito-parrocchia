@@ -16,6 +16,14 @@ Apri il file "aggiorna-qui.js" e modifica solo il testo tra i due accenti gravi 
   aggiorni, compare solo il numero.
   Per nascondere il riquadro lascia FOGLIO vuoto: const FOGLIO = ``;
 
+Aggiornamenti automatici (non serve fare niente)
+------------------------------------------------
+- Testimoni (testimoni.js): nuovi profili di SettimanaNews, due volte al giorno.
+- Notizie dalla Diocesi (diocesi.js e img/diocesi/): le notizie in evidenza nella
+  home di www.diocesi.trieste.it, tre volte al giorno (circa 7:30, 12:30, 17:30).
+  In home compaiono titolo, data, foto e breve presentazione, con il link
+  all'articolo sul sito della Diocesi.
+
 Non serve toccare gli altri file.
 
 Pagine
