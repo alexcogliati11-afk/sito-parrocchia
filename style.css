@@ -405,3 +405,4 @@ footer a:not([class]):hover,footer a:not([class]):focus-visible{color:#ffe7a8}
   .notizia small{display:none}
   .notizia-leggi{font-size:.9rem}
 }
+.ico-fb{width:1.05em;height:1.05em;vertical-align:-.18em;margin-right:.35em;text-decoration:none}
