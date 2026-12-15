@@ -37,6 +37,16 @@ pronto( () => {
     if (!lista.length) { if (box) box.hidden = true; return; }
     el.innerHTML = lista.map(avviso).join("");
   });
+  document.querySelectorAll("[data-vaticano-elenco]").forEach(el => {
+    const lista = typeof NOTIZIE_VATICANO === "undefined" ? [] : righe(NOTIZIE_VATICANO).slice(0, 4);
+    const box = el.closest("section");
+    if (!lista.length) return;
+    el.innerHTML = lista.map(r => {
+      const [data, titolo, testo, url] = r.split("|").map(s => s.trim());
+      return `<a class="notizia" href="${esc(url || "#")}"><span class="notizia-corpo"><time>${esc(data || "")}</time><strong>${esc(titolo || "")}</strong><small>${esc(testo || "")}</small><span class="notizia-leggi">Leggi la notizia</span></span></a>`;
+    }).join("");
+    if (box) box.hidden = false;
+  });
   const t = document.querySelector(".menu-btn");
   if (t) t.addEventListener("click", () => document.body.classList.toggle("menu-aperto"));
   document.querySelectorAll("[data-copia]").forEach(b => b.addEventListener("click", () => {

@@ -14,6 +14,9 @@
          in-famiglia-ANNO-NUMERO.pdf  (es. in-famiglia-2026-36.pdf)
      Il più recente compare in Avvisi, i precedenti vanno da soli in Archivio.
      Qui sotto, se vuoi, scrivi anche le date:  nome-del-file.pdf | numero e date
+   - DAL PAPA E DAL VATICANO (in home): una riga per notizia, nel formato
+         data | titolo | breve testo | indirizzo web
+     Le più in alto compaiono per prime (in home se ne vedono al massimo 4).
    ===================================================================== */
 
 const ORARI_MESSE = `
@@ -39,6 +42,11 @@ Avvento 2026 | Dona una notte al caldo | La Diocesi e la Caritas dedicano la cam
 21 dicembre 2026 | Concerto di Natale | Lunedì 21 dicembre alle ore 19.30, nella nostra chiesa (via Sant’Anastasio 9). Soprano Laura Martinelli, all’organo Guido Davanzo, presenta Cinzia Platania. Siete tutti invitati!
 Dal 17 gennaio 2027 | Percorso diocesano per i fidanzati | Per le coppie che si preparano al matrimonio cristiano: ogni domenica alle 18 nei locali della parrocchia di San Giacomo (Campo S. Giacomo 10), fino a Pasqua. Informazioni: pastoralefamiglia@diocesi.trieste.it | https://www.diocesi.trieste.it/blog/2026/12/11/al-via-un-percorso-diocesano-per-i-fidanzati/
 6 dicembre 2026 | Benvenuti nel nuovo sito | Da oggi la parrocchia ha un sito dove trovare orari delle messe, avvisi ed eventi. Tornate a trovarci!
+`;
+
+/* NOTIZIE_VATICANO: notizie dal Papa e dal Vaticano, mostrate in home. */
+const NOTIZIE_VATICANO = `
+15 dicembre 2026 | Giornata della Pace, la cooperazione antidoto alla logica del “dominismo” | Presentato in Sala Stampa vaticana il Messaggio del Papa per la 60ª Giornata mondiale della pace (1° gennaio 2027): “Disarmare la tecnica, servire la pace. La politica come responsabilità preventiva”. | https://www.vaticannews.va/it/vaticano/news/2026-12/conferenza-stampa-presentazione-messaggio-giornata-pace.html
 `;
 
 /* ARCHIVIO_EVENTI: avvisi di eventi passati, stesso formato degli AVVISI.
