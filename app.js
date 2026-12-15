@@ -63,6 +63,11 @@ pronto( function () {
   document.querySelectorAll('a[data-liturgia]').forEach(function (a) {
     a.href = 'https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=' + data;
   });
+  var giorni = ['Domenica', 'Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì', 'Sabato'];
+  var mesi = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
+  document.querySelectorAll('[data-oggi]').forEach(function (el) {
+    el.textContent = 'Oggi, ' + giorni[d.getDay()].toLowerCase() + ' ' + d.getDate() + ' ' + mesi[d.getMonth()];
+  });
 });
 
 // Effetti: intestazione che si riduce e comparsa dei blocchi allo scorrimento
