@@ -159,14 +159,20 @@ pronto( function () {
     box.querySelector('[data-t-testo]').textContent = t.home || ('Il nuovo profilo' + (t.autore ? ' di ' + t.autore : '') + ' su ' + fonte(t) + '.');
   }
   var el = document.querySelector('[data-testimoni]');
-  if (el) el.innerHTML = TESTIMONI.map(function (t) {
+  if (el) { el.innerHTML = TESTIMONI.map(function (t) {
     var testa = t.sottotitolo || 'Profili · SettimanaNews';
-    return '<article class="scheda testimone-scheda"><span class="etichetta-testimone">' + esc(testa) + '</span>' +
+    var link = t.link ? t.link.map(function (l) { return '<a class="bottone secondario" href="' + esc(l.url) + '">' + esc(l.testo) + '</a>'; }).join(' ')
+      : '<a class="bottone secondario" href="' + esc(t.url) + '">Leggi il profilo</a>';
+    var nota = t.link ? '' : '<p class="nota">' + (t.nome ? '“' + esc(t.titolo) + '”, ' : '') + (t.autore ? 'di ' + esc(t.autore) + ' · ' : '') + esc(t.nome ? fonte(t) : dataIt(t.data)) + '</p>';
+    return '<article class="scheda testimone-scheda"' + (t.id ? ' id="' + esc(t.id) + '"' : '') + '><span class="etichetta-testimone">' + esc(testa) + '</span>' +
       '<h2>' + esc(t.nome || t.titolo) + '</h2>' +
-      (t.testo ? '<p>' + esc(t.testo) + '</p>' : '') +
-      '<p class="nota">' + (t.nome ? '“' + esc(t.titolo) + '”, ' : '') + (t.autore ? 'di ' + esc(t.autore) + ' · ' : '') + esc(t.nome ? fonte(t) : dataIt(t.data)) + '</p>' +
-      '<p><a class="bottone secondario" href="' + esc(t.url) + '">Leggi il profilo</a></p></article>';
+      (t.motto ? '<p class="motto-testimone"><em>' + esc(t.motto) + '</em></p>' : '') +
+      (t.testo ? '<p>' + esc(t.testo) + '</p>' : '') + nota +
+      '<p class="link-testimone">' + link + '</p></article>';
   }).join('');
+    var h = location.hash && document.getElementById(location.hash.slice(1));
+    if (h) h.scrollIntoView();
+  }
 });
 
 // Notizie dalla Diocesi di Trieste (diocesi.js, aggiornato in automatico)

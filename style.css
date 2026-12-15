@@ -365,6 +365,9 @@ main{min-height:70vh}
 .in-evidenza p a{color:#fff;font-weight:700}
 .testimoni{display:grid;gap:22px;margin-top:24px}
 .testimone-scheda h2{margin:4px 0 10px}
+.testimone-scheda{scroll-margin-top:90px}
+.motto-testimone{margin:-4px 0 12px;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.25rem;color:var(--rosso)}
+.link-testimone{display:flex;flex-wrap:wrap;gap:10px}
 .etichetta-testimone{display:block;font-family:"Nunito",system-ui,sans-serif;font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--oro-scuro)}
 /* Link nel testo: colore deciso e sottolineatura, così non si confondono col testo normale */
 main a:not([class]),.link-enti a{color:#1f5bb5;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:rgba(31,91,181,.45);border-radius:2px;transition:color .2s,background .2s,text-decoration-color .2s}
