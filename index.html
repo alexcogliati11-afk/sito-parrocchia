@@ -9,7 +9,7 @@
 <link rel="preload" href="img/chiesa-hero.webp" as="image" fetchpriority="high">
 <link rel="preload" href="fonts/nunito-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261215b">
+<link rel="stylesheet" href="style.css?v=20261215c">
 <script data-goatcounter="https://cuoredimariatrieste.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body class="home">
@@ -22,9 +22,18 @@
 <span class="etichetta">Parrocchia · Trieste</span>
 <h1>Immacolato Cuore di Maria</h1>
 <p>Una comunità aperta, a due passi dalla Stazione Centrale.</p>
-<div class="hero-azioni"><a class="bottone" href="orari.html">Orari delle messe</a></div>
+<div class="hero-azioni"><a class="bottone hero-liturgia" data-liturgia href="https://www.chiesacattolica.it/liturgia-del-giorno/">Liturgia del giorno</a><a class="bottone" href="orari.html">Orari delle messe</a></div>
 </div></section>
 <main><div class="contenitore">
+
+<section class="liturgia-oggi" aria-labelledby="liturgia-titolo">
+<div class="liturgia-testo">
+<span class="liturgia-data" data-oggi>Oggi</span>
+<h2 id="liturgia-titolo">La liturgia del giorno</h2>
+<p>Le letture e il Vangelo della messa di oggi, dal sito della Chiesa Cattolica italiana.</p>
+</div>
+<a class="bottone liturgia-bottone" data-liturgia href="https://www.chiesacattolica.it/liturgia-del-giorno/">Leggi le letture di oggi</a>
+</section>
 
 <nav class="tessere" aria-label="Scorciatoie">
 <a class="tessera t1" href="orari.html"><strong>Messe</strong><small>Orari e celebrazioni</small></a>
@@ -73,11 +82,7 @@
 <div class="notizie-diocesi" data-vaticano-elenco></div>
 </section>
 
-<div class="due-colonne">
-<section class="scheda liturgia">
-<div><h2 style="margin:0">Liturgia del giorno</h2><p style="margin:4px 0 0">Le letture e il Vangelo di oggi, dal sito della Chiesa Cattolica italiana.</p></div>
-<a class="bottone secondario" data-liturgia href="https://www.chiesacattolica.it/liturgia-del-giorno/" target="_blank" rel="noopener">Leggi le letture di oggi</a>
-</section>
+<div class="approfondisci">
 <section class="scheda" >
 <div><h2 style="margin:0">Per approfondire</h2><p style="margin:4px 0 0">La Diocesi di Trieste e la Santa Sede, il settimanale diocesano, l’attualità di SettimanaNews e dell’agenzia SIR, il blog di Queriniana, la rivista di teologia Concilium e Nigrizia, il mensile dei Missionari Comboniani sull’Africa.</p></div>
 <div class="approfondimenti"><a class="link-approf" href="https://www.diocesi.trieste.it/" target="_blank" rel="noopener">Diocesi di Trieste</a><a class="link-approf" href="https://www.vatican.va/content/vatican/it.html" target="_blank" rel="noopener">La Santa Sede</a><a class="link-approf" href="https://domenicale.diocesi.trieste.it/" target="_blank" rel="noopener">Il Domenicale di San Giusto</a><a class="link-approf" href="https://www.settimananews.it/" target="_blank" rel="noopener">SettimanaNews</a><a class="link-approf" href="https://www.agensir.it/" target="_blank" rel="noopener">Agensir</a><a class="link-approf" href="https://www.queriniana.it/blog" target="_blank" rel="noopener">Blog Queriniana</a><a class="link-approf" href="https://www.queriniana.it/concilium" target="_blank" rel="noopener">Concilium</a><a class="link-approf" href="https://www.nigrizia.it/" target="_blank" rel="noopener">Nigrizia</a></div>
@@ -103,6 +108,6 @@
 <script src="testimoni.js?v=2"></script>
 <script src="diocesi.js?v=1"></script>
 <script src="aggiorna-qui.js?v=20261215b"></script>
-<script src="app.js?v=20261215b"></script>
+<script src="app.js?v=20261215c"></script>
 </body>
 </html>
