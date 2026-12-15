@@ -6,6 +6,11 @@
    (facoltativa), "home" la frase del riquadro in home (facoltativa). Per togliere un profilo, cancella il suo blocco { ... }. */
 const TESTIMONI = [
   {
+    "titolo": "Pietro Scoppola a cento anni dalla nascita",
+    "data": "2026-12-15",
+    "url": "https://www.settimananews.it/profili/pietro-scoppola-cento-anni-dalla-nascita/"
+  },
+  {
     "titolo": "David Maria Turoldo, una voce profetica",
     "nome": "David Maria Turoldo",
     "sottotitolo": "1916 – 1992 · Frate dei Servi di Maria, poeta",
