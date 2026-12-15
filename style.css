@@ -388,6 +388,9 @@ footer a:not([class]):hover,footer a:not([class]):focus-visible{color:#ffe7a8}
 .dalla-diocesi-testa{display:flex;align-items:flex-end;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;margin-bottom:16px}
 .dalla-diocesi-testa h2{margin:2px 0 0}
 .dalla-diocesi .etichetta-evidenza{color:var(--oro-scuro)}
+.dal-vaticano{margin-top:32px}
+.dal-vaticano .notizia{border-top-color:var(--oro-scuro)}
+.dal-vaticano .notizie-diocesi{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
 .link-tutte{font-weight:700;color:#1f5bb5;text-decoration:underline;text-underline-offset:3px}
 .notizie-diocesi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:16px}
 .notizia{display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden;color:var(--testo);text-decoration:none;box-shadow:0 8px 24px rgba(29,36,51,.09);border-top:5px solid var(--rosso);transition:transform .25s,box-shadow .25s}
