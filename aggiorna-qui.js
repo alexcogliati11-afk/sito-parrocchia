@@ -33,7 +33,6 @@ const FOGLIO = `in-famiglia-2026-36.pdf | N. 36/26 · 13 – 20 dicembre 2026`;
 const AVVISI = `
 Avvento 2026 | Dona una notte al caldo | La Diocesi e la Caritas dedicano la campagna d’Avvento al Piano Freddo, l’accoglienza notturna per chi è in strada. Come donare: nel foglio “In Famiglia” N. 35/26, che trovi in Archivio.
 13 dicembre 2026 | Terza domenica di Avvento | La santa Messa delle ore 10 sarà animata dai bambini del catechismo. A seguire merenda in campetto.
-14 – 16 dicembre 2026 | Mercatino parrocchiale di Natale | Lunedì 14 dicembre dalle 8.30 alle 12.00 e dalle 15.00 alle 17.30; martedì 15 e mercoledì 16 dicembre dalle 8.30 alle 12.00. | img/mercatino-natale-2026.webp
 15 dicembre 2026 | Giovani esploratori di vita e speranza | Alle ore 19.30 in campetto, incontro dei Giovani esploratori di vita e speranza.
 16 dicembre 2026 | Preghiera nello stile di Taizé | Alle ore 20.30 nella chiesa di San Giovanni Decollato (piazzale Gioberti), incontro di preghiera nello stile di Taizé.
 18 dicembre 2026 | Scuola di Teologia per tutti | Alle 18 in Seminario: “L’avventura della fede” – Pregare con i Salmi. Relatrice sr. Rosangela Lamanna.
@@ -52,6 +51,7 @@ const NOTIZIE_VATICANO = `
 /* ARCHIVIO_EVENTI: avvisi di eventi passati, stesso formato degli AVVISI.
    Compaiono nella pagina Archivio, i più in alto per primi. */
 const ARCHIVIO_EVENTI = `
+14 – 16 dicembre 2026 | Mercatino parrocchiale di Natale | Lunedì 14 dicembre dalle 8.30 alle 12.00 e dalle 15.00 alle 17.30; martedì 15 e mercoledì 16 dicembre dalle 8.30 alle 12.00. | img/mercatino-natale-2026.webp
 12 dicembre 2026 | Recita natalizia | Alle ore 10 recita natalizia della Scuola dell’Infanzia della Beata Vergine.
 11 dicembre 2026 | Scuola di Teologia per tutti | Alle 18 in Seminario: “L’avventura della fede” – il Vangelo secondo Giovanni. Relatore don Stefano Romanello.
 10 dicembre 2026 | Il Vescovo incontra la Caritas | Alle ore 18 il Vescovo incontra i volontari e il personale della Caritas.
