@@ -7,6 +7,21 @@
    { "testo": ..., "url": ... } al posto di "Leggi il profilo". Per togliere un profilo, cancella il suo blocco { ... }. */
 const TESTIMONI = [
   {
+    "titolo": "Willigis Jäger, una spiritualità interreligiosa",
+    "nome": "Willigis Jäger",
+    "id": "jager",
+    "sottotitolo": "1925 – 2020 · Monaco benedettino, maestro di meditazione",
+    "testo": "Monaco benedettino tedesco dal 1946 e sacerdote dal 1952, lavorando per l’opera missionaria Missio conobbe il Giappone e lo Zen: dal 1975 lo praticò in un monastero giapponese e nel 1980 fu riconosciuto maestro di meditazione. Tornato in Germania, nel 1983 fondò presso l’abbazia di Münsterschwarzach un centro di Zen e contemplazione cristiana. Le autorità della Chiesa contestarono il suo insegnamento e nel 2002 glielo vietarono; nel 2003 lasciò l’abbazia e fondò il Benediktushof, un centro di meditazione aperto a tutte le tradizioni, dove visse fino alla morte. Un articolo di SettimanaNews ne presenta il pensiero, a partire dal libro-intervista «L’onda è il mare».",
+    "home": "Monaco benedettino e maestro zen: la sua ricerca di Dio tra mistica cristiana e meditazione, su SettimanaNews.",
+    "url": "testimoni.html#jager",
+    "link": [
+      {
+        "testo": "Leggi l’articolo su SettimanaNews",
+        "url": "https://www.settimananews.it/spiritualita/willigis-jager-una-spiritualita-interreligiosa/"
+      }
+    ]
+  },
+  {
     "titolo": "Don Giuseppe Dossetti",
     "nome": "Don Giuseppe Dossetti",
     "id": "dossetti",
