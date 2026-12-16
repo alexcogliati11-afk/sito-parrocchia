@@ -14,7 +14,7 @@ const DIOCESI = [
   {
     "titolo": "Infiorata alla stele mariana di piazza Garibaldi",
     "url": "https://www.diocesi.trieste.it/blog/2026/12/09/infiorata-alla-stele-mariana-di-piazza-garibaldi-2026/",
-    "estratto": "Il testo della preghiera del Vescovo mons. Enrico Trevisi dopo la preghiera dell'Angelus per il tradizionale omaggio dell’Infiorata alla stele mariana in piazza Garibaldi, nella solennità…",
+    "estratto": "Il testo della preghiera del Vescovo mons. Enrico Trevisi dopo la preghiera dell’Angelus per il tradizionale omaggio dell’Infiorata alla stele mariana in piazza Garibaldi, nella solennità…",
     "data": "2026-12-09",
     "immagine": "img/diocesi/infiorata-alla-stele-mariana-di-piazza-garibaldi-2026.webp"
   },
