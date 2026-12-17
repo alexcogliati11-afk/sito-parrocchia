@@ -5,6 +5,13 @@
    Le modifiche fatte a mano vengono sovrascritte al successivo aggiornamento. */
 const DIOCESI = [
   {
+    "titolo": "Tempo di Natale | Celebrazioni presiedute dal Vescovo",
+    "url": "https://www.diocesi.trieste.it/blog/2026/12/17/tempo-di-natale-celebrazioni-presiedute-dal-vescovo-2026/",
+    "estratto": "Le Celebrazioni del Tempo di Natale presiedute dal Vescovo mons. Enrico Trevisi",
+    "data": "2026-12-17",
+    "immagine": "img/diocesi/tempo-di-natale-celebrazioni-presiedute-dal-vescovo-2026.webp"
+  },
+  {
     "titolo": "Al via un percorso diocesano per i fidanzati",
     "url": "https://www.diocesi.trieste.it/blog/2026/12/11/al-via-un-percorso-diocesano-per-i-fidanzati/",
     "estratto": "Da gennaio prede avvio un percorso diocesano di preparazione al sacramento del matrimonio, che si terrà presso la parrocchia di San Giacomo",
@@ -24,12 +31,5 @@ const DIOCESI = [
     "estratto": "Il testo della lettera del Vescovo Enrico ai bambini e alle bambine per San Nicolò.",
     "data": "2026-12-04",
     "immagine": "img/diocesi/lettera-del-vescovo-ai-bambini-e-alle-bambine-per-san-nicolo-2026.webp"
-  },
-  {
-    "titolo": "Quando la situazione si fa difficile, occorre una speranza più forte",
-    "url": "https://www.diocesi.trieste.it/blog/2026/12/03/quando-la-situazione-si-fa-difficile-occorre-una-speranza-piu-forte/",
-    "estratto": "All’inizio del tempo forte dell’Avvento, pubblichiamo la lettera, indirizzata al Vescovo e alla Diocesi, di mons. Christian Carlassare, missionario comboniano e Vescovo di Bentiu (Sud Sudan)",
-    "data": "2026-12-03",
-    "immagine": "img/diocesi/quando-la-situazione-si-fa-difficile-occorre-una-speranza-piu-forte.webp"
   }
 ];
