@@ -155,10 +155,12 @@ pronto( function () {
 });
 
 
-// Riquadri "In evidenza" a scadenza: data-fino="AAAA-MM-GG" (ultimo giorno incluso)
+// Riquadri "In evidenza" a scadenza: data-fino="AAAA-MM-GG" (ultimo giorno incluso), data-dal = primo giorno
 pronto( function () {
   var d = new Date(), oggi = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   document.querySelectorAll('[data-fino]').forEach(function (el) { if (oggi > el.dataset.fino) el.remove(); });
+  // data-dal="AAAA-MM-GG": il riquadro compare solo da quel giorno
+  document.querySelectorAll('[data-dal]').forEach(function (el) { if (oggi < el.dataset.dal) el.remove(); });
 });
 
 // Rubrica Testimoni (testimoni.js, aggiornato in automatico da SettimanaNews)
