@@ -5,6 +5,13 @@
    Le modifiche fatte a mano vengono sovrascritte al successivo aggiornamento. */
 const DIOCESI = [
   {
+    "titolo": "Ufficio Liturgico | Corsi di formazione per Ministri straordinari della Comunione",
+    "url": "https://www.diocesi.trieste.it/blog/2026/12/17/ufficio-liturgico-corsi-di-formazione-per-ministri-straordinari-della-comunione/",
+    "estratto": "L’Ufficio Liturgico Diocesano organizza due cicli di corsi formativi per Ministri straordinari della Comunione: uno è dedicato a quanti intendono ottenere il mandato, l’altro a quanti devono…",
+    "data": "2026-12-17",
+    "immagine": "img/diocesi/ufficio-liturgico-corsi-di-formazione-per-ministri-straordinari-della-comunione.webp"
+  },
+  {
     "titolo": "Tempo di Natale | Celebrazioni presiedute dal Vescovo",
     "url": "https://www.diocesi.trieste.it/blog/2026/12/17/tempo-di-natale-celebrazioni-presiedute-dal-vescovo-2026/",
     "estratto": "Le Celebrazioni del Tempo di Natale presiedute dal Vescovo mons. Enrico Trevisi",
@@ -24,12 +31,5 @@ const DIOCESI = [
     "estratto": "Il testo della preghiera del Vescovo mons. Enrico Trevisi dopo la preghiera dell’Angelus per il tradizionale omaggio dell’Infiorata alla stele mariana in piazza Garibaldi, nella solennità…",
     "data": "2026-12-09",
     "immagine": "img/diocesi/infiorata-alla-stele-mariana-di-piazza-garibaldi-2026.webp"
-  },
-  {
-    "titolo": "Lettera del Vescovo ai bambini e alle bambine per San Nicolò",
-    "url": "https://www.diocesi.trieste.it/blog/2026/12/04/lettera-del-vescovo-ai-bambini-e-alle-bambine-per-san-nicolo-2026/",
-    "estratto": "Il testo della lettera del Vescovo Enrico ai bambini e alle bambine per San Nicolò.",
-    "data": "2026-12-04",
-    "immagine": "img/diocesi/lettera-del-vescovo-ai-bambini-e-alle-bambine-per-san-nicolo-2026.webp"
   }
 ];
