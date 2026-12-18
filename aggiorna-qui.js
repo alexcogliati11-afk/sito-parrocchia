@@ -38,6 +38,7 @@ Avvento 2026 | Dona una notte al caldo | La Diocesi e la Caritas dedicano la cam
 16 dicembre 2026 | Preghiera nello stile di Taizé | Alle ore 20.30 nella chiesa di San Giovanni Decollato (piazzale Gioberti), incontro di preghiera nello stile di Taizé.
 18 dicembre 2026 | Scuola di Teologia per tutti | Alle 18 in Seminario: “L’avventura della fede” – Pregare con i Salmi. Relatrice sr. Rosangela Lamanna.
 19 dicembre 2026 | Presepe vivente 2026 | Organizzato dalle Suore di Carità dell’Assunzione con l’associazione Famiglia e Salute ODV e la parrocchia della Beata Vergine Addolorata. Partenza alle ore 17 dal convento delle suore (via Giarizzole 2) fino alla chiesa della Beata Vergine Addolorata in via Valmaura. A sostegno del progetto AVSI “Ogni persona è un bene infinito. Custodiamola”.
+19 – 20 dicembre 2026 | Natale di solidarietà | Sabato 19 e domenica 20 dicembre si potranno prendere delle buste dedicate, da riportare alle Messe di Natale, per sostenere l’attività solidale della parrocchia.
 20 dicembre 2026 | Quarta domenica di Avvento | Canterò per sempre l’amore del Signore.
 21 dicembre 2026 | Concerto di Natale | Lunedì 21 dicembre alle ore 19.30, nella nostra chiesa (via Sant’Anastasio 9). Soprano Laura Martinelli, all’organo Guido Davanzo, presenta Cinzia Platania. Siete tutti invitati!
 22 – 23 dicembre 2026 | Confessioni per Natale | Martedì 22 e mercoledì 23 dicembre, dalle 17.00 alle 18.00, in ufficio parrocchiale (via Ruggero Manna 6) c’è la possibilità di confessarsi in vista del Natale.
