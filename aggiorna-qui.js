@@ -41,6 +41,7 @@ Avvento 2026 | Dona una notte al caldo | La Diocesi e la Caritas dedicano la cam
 20 dicembre 2026 | Quarta domenica di Avvento | Canterò per sempre l’amore del Signore.
 21 dicembre 2026 | Concerto di Natale | Lunedì 21 dicembre alle ore 19.30, nella nostra chiesa (via Sant’Anastasio 9). Soprano Laura Martinelli, all’organo Guido Davanzo, presenta Cinzia Platania. Siete tutti invitati!
 22 – 23 dicembre 2026 | Confessioni per Natale | Martedì 22 e mercoledì 23 dicembre, dalle 17.00 alle 18.00, in ufficio parrocchiale (via Ruggero Manna 6) c’è la possibilità di confessarsi in vista del Natale.
+24 dicembre 2026 | Messa della notte di Natale e brindisi | Il 24 dicembre alle ore 23:00 Messa della notte di Natale. Dopo la Messa, brindisi di auguri aperto a tutti nella sala parrocchiale dell’oratorio.
 Dal 17 gennaio 2027 | Percorso diocesano per i fidanzati | Per le coppie che si preparano al matrimonio cristiano: ogni domenica alle 18 nei locali della parrocchia di San Giacomo (Campo S. Giacomo 10), fino a Pasqua. Informazioni: pastoralefamiglia@diocesi.trieste.it | https://www.diocesi.trieste.it/blog/2026/12/11/al-via-un-percorso-diocesano-per-i-fidanzati/
 6 dicembre 2026 | Benvenuti nel nuovo sito | Da oggi la parrocchia ha un sito dove trovare orari delle messe, avvisi ed eventi. Tornate a trovarci!
 `;
