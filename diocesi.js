@@ -5,18 +5,18 @@
    Le modifiche fatte a mano vengono sovrascritte al successivo aggiornamento. */
 const DIOCESI = [
   {
-    "titolo": "Ufficio Liturgico | Corsi di formazione per Ministri straordinari della Comunione",
-    "url": "https://www.diocesi.trieste.it/blog/2026/12/17/ufficio-liturgico-corsi-di-formazione-per-ministri-straordinari-della-comunione/",
-    "estratto": "L’Ufficio Liturgico Diocesano organizza due cicli di corsi formativi per Ministri straordinari della Comunione: uno è dedicato a quanti intendono ottenere il mandato, l’altro a quanti devono…",
-    "data": "2026-12-17",
-    "immagine": "img/diocesi/ufficio-liturgico-corsi-di-formazione-per-ministri-straordinari-della-comunione.webp"
-  },
-  {
     "titolo": "Tempo di Natale | Celebrazioni presiedute dal Vescovo",
     "url": "https://www.diocesi.trieste.it/blog/2026/12/17/tempo-di-natale-celebrazioni-presiedute-dal-vescovo-2026/",
     "estratto": "Le Celebrazioni del Tempo di Natale presiedute dal Vescovo mons. Enrico Trevisi",
     "data": "2026-12-17",
     "immagine": "img/diocesi/tempo-di-natale-celebrazioni-presiedute-dal-vescovo-2026.webp"
+  },
+  {
+    "titolo": "Ufficio Liturgico | Corsi di formazione per Ministri straordinari della Comunione",
+    "url": "https://www.diocesi.trieste.it/blog/2026/12/17/ufficio-liturgico-corsi-di-formazione-per-ministri-straordinari-della-comunione/",
+    "estratto": "L’Ufficio Liturgico Diocesano organizza due cicli di corsi formativi per Ministri straordinari della Comunione: uno è dedicato a quanti intendono ottenere il mandato, l’altro a quanti devono…",
+    "data": "2026-12-17",
+    "immagine": "img/diocesi/ufficio-liturgico-corsi-di-formazione-per-ministri-straordinari-della-comunione.webp"
   },
   {
     "titolo": "Al via un percorso diocesano per i fidanzati",
