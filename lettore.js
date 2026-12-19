@@ -5,14 +5,19 @@ const file = qs.get('f') || '';
 const box = document.querySelector('[data-pagine]');
 const da = document.referrer && new URL(document.referrer).origin === location.origin ? document.referrer : '';
 if (da) document.querySelectorAll('[data-torna]').forEach(a => { a.href = da; });
+// Altri documenti (es. biglietto d'auguri): leggi.html?d=nome-file.pdf&t=Titolo  (file nella cartella documenti/)
 const m = /^in-famiglia-(\d{4})-(\d+)\.pdf$/i.exec(file);
-if (!m) {
-  box.innerHTML = '<p>Foglio non trovato. <a href="avvisi.html">Vai agli avvisi</a>.</p>';
+const doc2 = qs.get('d') || '';
+const v = /^[\w.-]+$/.test(qs.get('v') || '') ? '?v=' + qs.get('v') : '';
+let url = '', titolo = '';
+if (m) { url = 'foglio/' + file + v; titolo = 'In Famiglia N. ' + m[2] + '/' + m[1].slice(2); }
+else if (/^[\w-]+\.pdf$/i.test(doc2)) { url = 'documenti/' + doc2 + v; titolo = (qs.get('t') || 'Documento').slice(0, 80); }
+if (!url) {
+  box.innerHTML = '<p>Documento non trovato. <a href="avvisi.html">Vai agli avvisi</a>.</p>';
 } else {
-  const url = 'foglio/' + file + (/^[\w.-]+$/.test(qs.get('v') || '') ? '?v=' + qs.get('v') : '');
   document.querySelector('[data-scarica]').href = url;
-  document.querySelector('[data-titolo]').textContent = 'In Famiglia N. ' + m[2] + '/' + m[1].slice(2);
-  document.title = 'In Famiglia N. ' + m[2] + '/' + m[1].slice(2) + ' – Parrocchia Immacolato Cuore di Maria, Trieste';
+  document.querySelector('[data-titolo]').textContent = titolo;
+  document.title = titolo + ' – Parrocchia Immacolato Cuore di Maria, Trieste';
   try {
     const pdfjs = await import('./pdfjs/pdf.min.mjs');
     pdfjs.GlobalWorkerOptions.workerSrc = 'pdfjs/pdf.worker.min.mjs';
@@ -31,6 +36,6 @@ if (!m) {
       await pag.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
     }
   } catch (e) {
-    box.innerHTML = '<p>Non riesco a mostrare il foglio qui. <a href="' + url + '">Aprilo come PDF</a>.</p>';
+    box.innerHTML = '<p>Non riesco a mostrare il documento qui. <a href="' + url + '">Aprilo come PDF</a>.</p>';
   }
 }
