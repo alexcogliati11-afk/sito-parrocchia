@@ -12,6 +12,13 @@ const DIOCESI = [
     "immagine": "img/diocesi/tempo-di-natale-celebrazioni-presiedute-dal-vescovo-2026.webp"
   },
   {
+    "titolo": "“Ero malato e sei venuto a visitarmi…”",
+    "url": "https://www.diocesi.trieste.it/blog/2026/12/17/ero-malato-e-sei-venuto-a-visitarmi/",
+    "estratto": "Gli appuntamenti del Vescovo per gli auguri natalizi nelle varie strutture assistenziali e sanitarie e relativi ospiti, famigliari, lavoratori, volontari",
+    "data": "2026-12-17",
+    "immagine": "img/diocesi/ero-malato-e-sei-venuto-a-visitarmi.webp"
+  },
+  {
     "titolo": "Ufficio Liturgico | Corsi di formazione per Ministri straordinari della Comunione",
     "url": "https://www.diocesi.trieste.it/blog/2026/12/17/ufficio-liturgico-corsi-di-formazione-per-ministri-straordinari-della-comunione/",
     "estratto": "L’Ufficio Liturgico Diocesano organizza due cicli di corsi formativi per Ministri straordinari della Comunione: uno è dedicato a quanti intendono ottenere il mandato, l’altro a quanti devono…",
@@ -24,12 +31,5 @@ const DIOCESI = [
     "estratto": "Da gennaio prede avvio un percorso diocesano di preparazione al sacramento del matrimonio, che si terrà presso la parrocchia di San Giacomo",
     "data": "2026-12-11",
     "immagine": "img/diocesi/al-via-un-percorso-diocesano-per-i-fidanzati.webp"
-  },
-  {
-    "titolo": "Infiorata alla stele mariana di piazza Garibaldi",
-    "url": "https://www.diocesi.trieste.it/blog/2026/12/09/infiorata-alla-stele-mariana-di-piazza-garibaldi-2026/",
-    "estratto": "Il testo della preghiera del Vescovo mons. Enrico Trevisi dopo la preghiera dell’Angelus per il tradizionale omaggio dell’Infiorata alla stele mariana in piazza Garibaldi, nella solennità…",
-    "data": "2026-12-09",
-    "immagine": "img/diocesi/infiorata-alla-stele-mariana-di-piazza-garibaldi-2026.webp"
   }
 ];
