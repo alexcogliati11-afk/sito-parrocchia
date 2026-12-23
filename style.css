@@ -447,3 +447,11 @@ footer a:not([class]):hover,footer a:not([class]):focus-visible{color:#ffe7a8}
 .augurio-immagine img{display:block;width:100%;height:auto;border-radius:6px;border:3px solid var(--giallo);box-shadow:0 8px 20px rgba(29,58,110,.18)}
 @media (min-width:861px){.augurio-natale{display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:34px;align-items:start}.augurio-immagine{margin:0;max-width:none;position:sticky;top:90px}}
 @media (max-width:860px){.augurio-natale{padding:26px 20px 24px}.augurio-citazione{padding:18px 12px}}
+
+/* Orari delle feste (avvisi.html) */
+.orari-feste{margin:10px 0 30px;scroll-margin-top:130px}
+.orari-feste .orario{flex-wrap:wrap;gap:2px 12px}
+.orari-feste .orario strong{margin-left:auto;text-align:right;white-space:nowrap}
+.orari-feste .orario small{display:block;font-size:.85rem}
+.orari-feste .festa span{color:var(--rosso);font-weight:700}
+.orari-feste .festa small{font-weight:400}
