@@ -5,6 +5,13 @@
    Le modifiche fatte a mano vengono sovrascritte al successivo aggiornamento. */
 const DIOCESI = [
   {
+    "titolo": "Gli auguri del Vescovo Enrico per il Santo Natale",
+    "url": "https://www.diocesi.trieste.it/blog/2026/12/25/gli-auguri-del-vescovo-enrico-per-il-santo-natale/",
+    "estratto": "Il messaggio e il video augurale del Vescovo Enrico per la solennità del Natale del Signore 2026",
+    "data": "2026-12-25",
+    "immagine": "img/diocesi/gli-auguri-del-vescovo-enrico-per-il-santo-natale.webp"
+  },
+  {
     "titolo": "Tempo di Natale | Celebrazioni presiedute dal Vescovo",
     "url": "https://www.diocesi.trieste.it/blog/2026/12/17/tempo-di-natale-celebrazioni-presiedute-dal-vescovo-2026/",
     "estratto": "Le Celebrazioni del Tempo di Natale presiedute dal Vescovo mons. Enrico Trevisi",
@@ -24,12 +31,5 @@ const DIOCESI = [
     "estratto": "Chiusura degli uffici di Curia da giovedì 24 (ore 12) a giovedì 31 dicembre 2026 per le festività natalizie.",
     "data": "2026-12-17",
     "immagine": "img/diocesi/comunicato-chiusura-festivita-natale-2026.webp"
-  },
-  {
-    "titolo": "Ufficio Liturgico | Corsi di formazione per Ministri straordinari della Comunione",
-    "url": "https://www.diocesi.trieste.it/blog/2026/12/17/ufficio-liturgico-corsi-di-formazione-per-ministri-straordinari-della-comunione/",
-    "estratto": "L’Ufficio Liturgico Diocesano organizza due cicli di corsi formativi per Ministri straordinari della Comunione: uno è dedicato a quanti intendono ottenere il mandato, l’altro a quanti devono…",
-    "data": "2026-12-17",
-    "immagine": "img/diocesi/ufficio-liturgico-corsi-di-formazione-per-ministri-straordinari-della-comunione.webp"
   }
 ];
